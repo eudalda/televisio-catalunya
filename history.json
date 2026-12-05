@@ -8,5 +8,46 @@
     "logos": 71,
     "epg_errors": [],
     "changes": []
+  },
+  {
+    "checked_at": "2026-12-05T16:36:58.586249+00:00",
+    "total": 71,
+    "operational": 47,
+    "full_hd": 20,
+    "epg_covered": 57,
+    "logos": 71,
+    "epg_errors": [],
+    "changes": [
+      {
+        "key": "ch15",
+        "name": "TV3CAT",
+        "from": "https://directes-tv-es.3catdirectes.cat/live-origin/tvc-hls/master.m3u8",
+        "to": "https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8"
+      },
+      {
+        "key": "ch17",
+        "name": "À Punt",
+        "from": "https://bcovlive-a.akamaihd.net/8499d938ef904e39b58a4adec2ddeada/eu-west-1/6057955885001/playlist_dvr.m3u8",
+        "to": "https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8"
+      },
+      {
+        "key": "ch41",
+        "name": "TAC 12",
+        "from": "https://ingest1-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8",
+        "to": "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8"
+      },
+      {
+        "key": "ch55",
+        "name": "La 2",
+        "from": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8",
+        "to": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618"
+      },
+      {
+        "key": "ch59",
+        "name": "Clan",
+        "from": "https://rtvelivestream.rtve.es/rtvesec/clan/clan_main.m3u8",
+        "to": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620"
+      }
+    ]
   }
 ]
