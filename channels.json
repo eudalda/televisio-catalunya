@@ -8,7 +8,9 @@
     "sources": [
       "https://directes-tv-cat.3catdirectes.cat/live-origin/tv3-hls/master.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8"
+    ]
   },
   {
     "key": "ch3",
@@ -30,7 +32,9 @@
     "sources": [
       "https://directes-tv-cat.3catdirectes.cat/live-origin/esport3-hls/master.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://directes-tv-es.3catdirectes.cat/live-origin/esport3-hls/master.m3u8"
+    ]
   },
   {
     "key": "ch7",
@@ -41,7 +45,9 @@
     "sources": [
       "https://directes-tv-cat.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://directes-tv-cat.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8"
+    ]
   },
   {
     "key": "ch9",
@@ -63,7 +69,9 @@
     "sources": [
       "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8"
+    ]
   },
   {
     "key": "ch13",
@@ -85,7 +93,10 @@
     "sources": [
       "https://directes-tv-es.3catdirectes.cat/live-origin/tvc-hls/master.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://directes-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8",
+      "https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8"
+    ]
   },
   {
     "key": "ch17",
@@ -96,7 +107,9 @@
     "sources": [
       "https://bcovlive-a.akamaihd.net/8499d938ef904e39b58a4adec2ddeada/eu-west-1/6057955885001/playlist_dvr.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8"
+    ]
   },
   {
     "key": "ch19",
@@ -140,7 +153,9 @@
     "sources": [
       "https://liveingesta318.cdnmedia.tv/m1tvlive/smil:live.smil/playlist.m3u8?DVR="
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://liveingesta118.cdnmedia.tv/m1tvlive/smil:live.smil/master.m3u8"
+    ]
   },
   {
     "key": "ch27",
@@ -162,7 +177,9 @@
     "sources": [
       "https://ventdelnord.tv:8080/girona/directe.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "http://ventdelnord.tv:8080/girona/directe.m3u8"
+    ]
   },
   {
     "key": "ch31",
@@ -173,7 +190,9 @@
     "sources": [
       "https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://liveingesta118.cdnmedia.tv/costabravatvlive/smil:live.smil/master.m3u8"
+    ]
   },
   {
     "key": "ch33",
@@ -195,7 +214,9 @@
     "sources": [
       "https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://liveingesta118.cdnmedia.tv/badalonatvlive/smil:live.smil/master.m3u8"
+    ]
   },
   {
     "key": "ch37",
@@ -206,7 +227,9 @@
     "sources": [
       "https://liveingesta318.cdnmedia.tv/9tvlive/smil:live.smil/playlist.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://liveingesta118.cdnmedia.tv/9tvlive/smil:live.smil/master.m3u8"
+    ]
   },
   {
     "key": "ch39",
@@ -228,7 +251,9 @@
     "sources": [
       "https://ingest1-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8"
+    ]
   },
   {
     "key": "ch43",
@@ -250,7 +275,9 @@
     "sources": [
       "https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://liveingesta118.cdnmedia.tv/lleidatvlive/smil:live.smil/master.m3u8"
+    ]
   },
   {
     "key": "ch47",
@@ -261,7 +288,9 @@
     "sources": [
       "https://liveingesta118.cdnmedia.tv/olottvlive/smil:live.smil/playlist.m3u8?DVR"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://liveingesta118.cdnmedia.tv/olottvlive/smil:live.smil/master.m3u8"
+    ]
   },
   {
     "key": "ch49",
@@ -272,7 +301,9 @@
     "sources": [
       "https://ingest1-video.streaming-pro.com/canalteABR/ctestream/playlist.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://liveingesta118.cdnmedia.tv/canaltetvlive/smil:live.smil/master.m3u8"
+    ]
   },
   {
     "key": "ch51",
@@ -283,7 +314,9 @@
     "sources": [
       "https://liveingesta118.cdnmedia.tv//tvripolleslive/smil:live.smil/playlist.m3u8?DVR"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://liveingesta118.cdnmedia.tv/tvripolleslive/smil:live.smil/master.m3u8"
+    ]
   },
   {
     "key": "ch53",
@@ -305,7 +338,9 @@
     "sources": [
       "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618"
+    ]
   },
   {
     "key": "ch57",
@@ -327,7 +362,11 @@
     "sources": [
       "https://rtvelivestream.rtve.es/rtvesec/clan/clan_main.m3u8"
     ],
-    "approved_alternatives": []
+    "approved_alternatives": [
+      "https://ztnr.rtve.es/ztnr/5466990.m3u8",
+      "https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8",
+      "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620"
+    ]
   },
   {
     "key": "ch61",
