@@ -1,21 +1,50 @@
-name: Comprova emissions
+name: Manteniment IPTV
 on:
   schedule:
     - cron: '17 6 * * *'
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/check.yml'
+      - 'maintain.py'
+      - 'discover.py'
+concurrency:
+  group: iptv-maintenance
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python check_streams.py
-      - run: |
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python maintain.py
+      - name: Descobriment setmanal
+        run: |
+          if [ "$(date -u +%u)" = 1 ] || [ ! -f candidates.json ]; then
+            python discover.py
+          fi
+      - name: Publica resultats
+        run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add status.json
-          git diff --cached --quiet || (git commit -m 'Actualitza estat de les emissions' && git push)
+          git add tv.m3u channels.json status.json history.json
+          for f in epg.xml.gz candidates.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          git diff --cached --quiet || (git commit -m 'Actualitza estat IPTV, EPG i historial' && git push)
+      - name: Resum
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          s=json.load(open("status.json"))
+          print("## Estat de Televisió Catalunya")
+          for k in ("total","operational","full_hd","epg_covered","logos"):
+              print(f"- {k}: {s[k]}")
+          print("\nEls errors poden correspondre a restriccions geogràfiques.")
+          PY
