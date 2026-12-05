@@ -205,19 +205,6 @@
     "approved_alternatives": []
   },
   {
-    "key": "ch25",
-    "name": "tvmataró",
-    "group": "03 Televisió local catalana",
-    "epg_id": "Xarxa_TVMataro.TV",
-    "logo": "https://graph.facebook.com/tvmataro/picture?width=200&height=200",
-    "sources": [
-      "https://liveingesta318.cdnmedia.tv/m1tvlive/smil:live.smil/playlist.m3u8?DVR="
-    ],
-    "approved_alternatives": [
-      "https://liveingesta118.cdnmedia.tv/m1tvlive/smil:live.smil/master.m3u8"
-    ]
-  },
-  {
     "key": "ch29",
     "name": "TV Girona",
     "group": "03 Televisió local catalana",
@@ -259,19 +246,6 @@
     ]
   },
   {
-    "key": "ch37",
-    "name": "El 9 TV",
-    "group": "03 Televisió local catalana",
-    "epg_id": "Xarxa_El_9_TV.TV",
-    "logo": "https://pbs.twimg.com/profile_images/1501487846317867013/T7_Kdba8_200x200.jpg",
-    "sources": [
-      "https://liveingesta318.cdnmedia.tv/9tvlive/smil:live.smil/playlist.m3u8"
-    ],
-    "approved_alternatives": [
-      "https://liveingesta118.cdnmedia.tv/9tvlive/smil:live.smil/master.m3u8"
-    ]
-  },
-  {
     "key": "ch45",
     "name": "Lleida TV",
     "group": "03 Televisió local catalana",
@@ -287,43 +261,59 @@
     ]
   },
   {
-    "key": "ch47",
-    "name": "Olot TV",
+    "key": "local_tdt_1",
+    "name": "VOTV",
     "group": "03 Televisió local catalana",
-    "epg_id": "Xarxa_Olot_TV.TV",
-    "logo": "https://graph.facebook.com/olotelevisio/picture?width=200&height=200",
+    "epg_id": "Xarxa_VOTV.TV",
+    "logo": "https://graph.facebook.com/votv.cat/picture?width=200&height=200",
     "sources": [
-      "https://liveingesta118.cdnmedia.tv/olottvlive/smil:live.smil/playlist.m3u8?DVR"
+      "https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8"
     ],
-    "approved_alternatives": [
-      "https://liveingesta118.cdnmedia.tv/olottvlive/smil:live.smil/master.m3u8"
-    ]
+    "approved_alternatives": []
   },
   {
-    "key": "ch49",
-    "name": "Canal Terres de l'Ebre",
+    "key": "local_tdt_2",
+    "name": "TV Sabadell - Vallès",
     "group": "03 Televisió local catalana",
-    "epg_id": "Xarxa_Canal_Terres_Ebre.TV",
-    "logo": "https://graph.facebook.com/canal.terresdelebre/picture?width=200&height=200",
+    "epg_id": "Xarxa_TV_Sabadell_Valles.TV",
+    "logo": "https://graph.facebook.com/tvsabadellvalles/picture?width=200&height=200",
     "sources": [
-      "https://ingest1-video.streaming-pro.com/canalteABR/ctestream/playlist.m3u8"
+      "https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8"
     ],
-    "approved_alternatives": [
-      "https://liveingesta118.cdnmedia.tv/canaltetvlive/smil:live.smil/master.m3u8"
-    ]
+    "approved_alternatives": []
   },
   {
-    "key": "ch51",
-    "name": "TV del Ripollès",
+    "key": "local_tdt_3",
+    "name": "Canal Taronja Central",
     "group": "03 Televisió local catalana",
-    "epg_id": "Xarxa_Televisio_Ripolles.TV",
-    "logo": "https://graph.facebook.com/televisiodelripolles/picture?width=200&height=200",
+    "epg_id": "Xarxa_Canal_Taronja_Central.TV",
+    "logo": "https://graph.facebook.com/taronja.cat/picture?width=200&height=200",
     "sources": [
-      "https://liveingesta118.cdnmedia.tv//tvripolleslive/smil:live.smil/playlist.m3u8?DVR"
+      "https://ingest1-video.streaming-pro.com/canaltaronja/central/playlist.m3u8"
     ],
-    "approved_alternatives": [
-      "https://liveingesta118.cdnmedia.tv/tvripolleslive/smil:live.smil/master.m3u8"
-    ]
+    "approved_alternatives": []
+  },
+  {
+    "key": "local_tdt_4",
+    "name": "Canal Taronja Anoia",
+    "group": "03 Televisió local catalana",
+    "epg_id": "Xarxa_Canal_Taronja_Anoia.TV",
+    "logo": "https://graph.facebook.com/canaltaronjaanoia/picture?width=200&height=200",
+    "sources": [
+      "https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8"
+    ],
+    "approved_alternatives": []
+  },
+  {
+    "key": "local_tdt_5",
+    "name": "Canal Taronja Osona i Moianès",
+    "group": "03 Televisió local catalana",
+    "epg_id": "",
+    "logo": "https://graph.facebook.com/TaronjaTV/picture?width=200&height=200",
+    "sources": [
+      "https://ingest1-video.streaming-pro.com/canaltaronja/osona/playlist.m3u8"
+    ],
+    "approved_alternatives": []
   },
   {
     "key": "ch55",
