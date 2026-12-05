@@ -33,24 +33,24 @@ https://ingest2-video.streaming-pro.com/creus/stream/playlist.m3u8
 https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Xarxa_Canal_10_Emporda.TV" tvg-name="Canal 10 Empordà" tvg-logo="https://graph.facebook.com/canal10emporda/picture?width=200&height=200" group-title="03 Televisió local catalana",Canal 10 Empordà
 https://ventdelnord.tv:8080/escala/directe.m3u8
-#EXTINF:-1 tvg-id="Xarxa_TVMataro.TV" tvg-name="tvmataró" tvg-logo="https://graph.facebook.com/tvmataro/picture?width=200&height=200" group-title="03 Televisió local catalana",tvmataró
-https://liveingesta318.cdnmedia.tv/m1tvlive/smil:live.smil/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="Xarxa_TV_Girona.TV" tvg-name="TV Girona" tvg-logo="https://graph.facebook.com/tvgirona/picture?width=200&height=200" group-title="03 Televisió local catalana",TV Girona
 https://ventdelnord.tv:8080/girona/directe.m3u8
 #EXTINF:-1 tvg-id="Xarxa_TV_Costa_Brava.TV" tvg-name="TV Costa Brava" tvg-logo="https://graph.facebook.com/tvcostabrava/picture?width=200&height=200" group-title="03 Televisió local catalana",TV Costa Brava
 https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Xarxa_Televisio_BDN.TV" tvg-name="Badalona TV" tvg-logo="https://pbs.twimg.com/profile_images/1993636082642976768/7YX0mFB8_200x200.jpg" group-title="03 Televisió local catalana",Badalona TV
 https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8?DVR
-#EXTINF:-1 tvg-id="Xarxa_El_9_TV.TV" tvg-name="El 9 TV" tvg-logo="https://pbs.twimg.com/profile_images/1501487846317867013/T7_Kdba8_200x200.jpg" group-title="03 Televisió local catalana",El 9 TV
-https://liveingesta318.cdnmedia.tv/9tvlive/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Xarxa_LleidaTV.TV" tvg-name="Lleida TV" tvg-logo="https://graph.facebook.com/LleidaTV/picture?width=200&height=200" group-title="03 Televisió local catalana",Lleida TV
 https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8?DVR
-#EXTINF:-1 tvg-id="Xarxa_Olot_TV.TV" tvg-name="Olot TV" tvg-logo="https://graph.facebook.com/olotelevisio/picture?width=200&height=200" group-title="03 Televisió local catalana",Olot TV
-https://liveingesta118.cdnmedia.tv/olottvlive/smil:live.smil/playlist.m3u8?DVR
-#EXTINF:-1 tvg-id="Xarxa_Canal_Terres_Ebre.TV" tvg-name="Canal Terres de l'Ebre" tvg-logo="https://graph.facebook.com/canal.terresdelebre/picture?width=200&height=200" group-title="03 Televisió local catalana",Canal Terres de l'Ebre
-https://ingest1-video.streaming-pro.com/canalteABR/ctestream/playlist.m3u8
-#EXTINF:-1 tvg-id="Xarxa_Televisio_Ripolles.TV" tvg-name="TV del Ripollès" tvg-logo="https://graph.facebook.com/televisiodelripolles/picture?width=200&height=200" group-title="03 Televisió local catalana",TV del Ripollès
-https://liveingesta118.cdnmedia.tv//tvripolleslive/smil:live.smil/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="Xarxa_VOTV.TV" tvg-name="VOTV" tvg-logo="https://graph.facebook.com/votv.cat/picture?width=200&height=200" group-title="03 Televisió local catalana",VOTV
+https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
+#EXTINF:-1 tvg-id="Xarxa_TV_Sabadell_Valles.TV" tvg-name="TV Sabadell - Vallès" tvg-logo="https://graph.facebook.com/tvsabadellvalles/picture?width=200&height=200" group-title="03 Televisió local catalana",TV Sabadell - Vallès
+https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8
+#EXTINF:-1 tvg-id="Xarxa_Canal_Taronja_Central.TV" tvg-name="Canal Taronja Central" tvg-logo="https://graph.facebook.com/taronja.cat/picture?width=200&height=200" group-title="03 Televisió local catalana",Canal Taronja Central
+https://ingest1-video.streaming-pro.com/canaltaronja/central/playlist.m3u8
+#EXTINF:-1 tvg-id="Xarxa_Canal_Taronja_Anoia.TV" tvg-name="Canal Taronja Anoia" tvg-logo="https://graph.facebook.com/canaltaronjaanoia/picture?width=200&height=200" group-title="03 Televisió local catalana",Canal Taronja Anoia
+https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal Taronja Osona i Moianès" tvg-logo="https://graph.facebook.com/TaronjaTV/picture?width=200&height=200" group-title="03 Televisió local catalana",Canal Taronja Osona i Moianès
+https://ingest1-video.streaming-pro.com/canaltaronja/osona/playlist.m3u8
 #EXTINF:-1 tvg-id="La2.TV" tvg-name="La 2" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" group-title="04 Espanya",La 2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
 #EXTINF:-1 tvg-id="Clan.TV" tvg-name="Clan" tvg-logo="https://graph.facebook.com/clantve/picture?width=200&height=200" group-title="04 Espanya",Clan
