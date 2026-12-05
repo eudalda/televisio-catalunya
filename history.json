@@ -49,5 +49,15 @@
         "to": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620"
       }
     ]
+  },
+  {
+    "checked_at": "2026-12-05T16:54:19.214066+00:00",
+    "total": 63,
+    "operational": 47,
+    "full_hd": 23,
+    "epg_covered": 54,
+    "logos": 63,
+    "epg_errors": [],
+    "changes": []
   }
 ]
