@@ -22,12 +22,13 @@ def probe(url):
         p=subprocess.run(["ffprobe","-v","error","-rw_timeout","12000000","-show_streams","-show_format","-of","json",url],capture_output=True,text=True,timeout=30)
         data=json.loads(p.stdout or "{}")
         streams=data.get("streams",[])
-        v=next((x for x in streams if x.get("codec_type")=="video"),{})
+        videos=[x for x in streams if x.get("codec_type")=="video"]
+        v=max(videos,key=lambda x:x.get("height") or 0,default={})
         a=next((x for x in streams if x.get("codec_type")=="audio"),{})
         elapsed=round(time.monotonic()-start,1)
-        if p.returncode or not v or not a: return {"ok":False,"reason":"no s'ha detectat vídeo i àudio"}
+        if p.returncode or not v or not a: return {"ok":False,"reason":"no s'ha detectat vídeo i àudio","detail":p.stderr[-1200:]}
         p=subprocess.run(["ffmpeg","-nostdin","-v","error","-rw_timeout","12000000","-i",url,"-t","5","-map","0:v:0","-map","0:a:0","-f","null","-"],capture_output=True,timeout=35)
-        return {"ok":p.returncode==0,"height":v.get("height"),"width":v.get("width"),"video_codec":v.get("codec_name"),"audio_codec":a.get("codec_name"),"fps":v.get("avg_frame_rate"),"bitrate":data.get("format",{}).get("bit_rate"),"probe_seconds":elapsed,"reason":"" if p.returncode==0 else "error de descodificació"}
+        return {"ok":p.returncode==0,"height":v.get("height"),"width":v.get("width"),"video_codec":v.get("codec_name"),"audio_codec":a.get("codec_name"),"fps":v.get("avg_frame_rate"),"available_heights":sorted({x.get("height") for x in videos if x.get("height")}),"bitrate":data.get("format",{}).get("bit_rate"),"probe_seconds":elapsed,"reason":"" if p.returncode==0 else "error de descodificació","detail":p.stderr.decode(errors="replace")[-1200:]}
     except Exception as e: return {"ok":False,"reason":type(e).__name__}
 def logo_ok(url):
     if not url: return False
@@ -37,6 +38,7 @@ def logo_ok(url):
     except Exception: return False
 channels=read_json("channels.json",[])
 assert channels and len({c["key"] for c in channels})==len(channels)
+assert [c["key"] for c in channels[:8]]==["ch1","ch3","ch5","ch7","ch9","ch11","ch13","ch15"], "Cal preservar els canals catalans en primera posició"
 previous=read_json("status.json",{})
 old={r.get("key"):r for r in previous.get("results",[])}
 changes=[]
@@ -48,17 +50,19 @@ def check(c):
     change=None
     # Geo-blocking is indistinguishable from outage on a cloud runner.
     # Only explicitly approved same-channel sources may replace a failing source.
-    if streak>=3:
+    alternative_tests=[]
+    if not result["ok"]:
         for alt in c.get("approved_alternatives",[]):
             if alt==current: continue
             test=probe(alt)
-            if test["ok"]:
+            alternative_tests.append({"url":alt,**test})
+            if test["ok"] and streak>=2:
                 change={"key":c["key"],"name":c["name"],"from":current,"to":alt}
                 c["sources"]=[alt]+[u for u in c["sources"] if u!=alt]
                 result=test
                 streak=0
                 break
-    return dict(result,key=c["key"],channel=c["name"],group=c["group"],failure_streak=streak,logo_ok=logo_ok(c["logo"]),change=change)
+    return dict(result,key=c["key"],channel=c["name"],group=c["group"],failure_streak=streak,alternative_tests=alternative_tests,logo_ok=logo_ok(c["logo"]),change=change)
 with cf.ThreadPoolExecutor(max_workers=6) as pool:
     results=list(pool.map(check,channels))
 changes=[r["change"] for r in results if r["change"]]
