@@ -38,7 +38,7 @@ def logo_ok(url):
     except Exception: return False
 channels=read_json("channels.json",[])
 assert channels and len({c["key"] for c in channels})==len(channels)
-assert [c["key"] for c in channels[:8]]==["ch1","ch3","ch5","ch7","ch9","ch11","ch13","ch15"], "Cal preservar els canals catalans en primera posició"
+assert [c["key"] for c in channels[:11]]==["ch1","ch3","ch5","ch7","ch9","ch11","ch13","ch15","ch17","ch19","ch21"], "Cal preservar els canals catalans en primera posició"
 previous=read_json("status.json",{})
 old={r.get("key"):r for r in previous.get("results",[])}
 changes=[]
