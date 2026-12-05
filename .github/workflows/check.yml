@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -37,7 +40,15 @@ jobs:
           for f in epg.xml.gz candidates.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
-          git diff --cached --quiet || (git commit -m 'Actualitza estat IPTV, EPG i historial' && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m 'Actualitza estat IPTV, EPG i historial'
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || { git rebase --abort; exit 1; }
+              if git push origin HEAD:main; then exit 0; fi
+              sleep 3
+            done
+            exit 1
+          fi
       - name: Resum
         run: |
           python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
