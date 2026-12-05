@@ -147,6 +147,64 @@
     "approved_alternatives": []
   },
   {
+    "key": "ch27",
+    "name": "Empordà TV",
+    "group": "03 Televisió local catalana",
+    "epg_id": "Xarxa_EmpordaTV.TV",
+    "logo": "https://graph.facebook.com/empordatv/picture?width=200&height=200",
+    "sources": [
+      "https://video3.lhdserver.es/empordatv2/live.m3u8"
+    ],
+    "approved_alternatives": []
+  },
+  {
+    "key": "ch41",
+    "name": "TAC 12",
+    "group": "03 Televisió local catalana",
+    "epg_id": "Xarxa_TAC12.TV",
+    "logo": "https://graph.facebook.com/tacdotze/picture?width=200&height=200",
+    "sources": [
+      "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8",
+      "https://ingest1-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8"
+    ],
+    "approved_alternatives": [
+      "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8"
+    ]
+  },
+  {
+    "key": "ch39",
+    "name": "Canal Reus TV",
+    "group": "03 Televisió local catalana",
+    "epg_id": "Xarxa_Canal_Reus_TV.TV",
+    "logo": "https://graph.facebook.com/canalreus.cat/picture?width=200&height=200",
+    "sources": [
+      "https://ingest2-video.streaming-pro.com/creus/stream/playlist.m3u8"
+    ],
+    "approved_alternatives": []
+  },
+  {
+    "key": "ch43",
+    "name": "Canal Terrassa",
+    "group": "03 Televisió local catalana",
+    "epg_id": "Xarxa_Canal_Terrassa.TV",
+    "logo": "https://graph.facebook.com/canalterrassa/picture?width=200&height=200",
+    "sources": [
+      "https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8"
+    ],
+    "approved_alternatives": []
+  },
+  {
+    "key": "ch33",
+    "name": "Canal 10 Empordà",
+    "group": "03 Televisió local catalana",
+    "epg_id": "Xarxa_Canal_10_Emporda.TV",
+    "logo": "https://graph.facebook.com/canal10emporda/picture?width=200&height=200",
+    "sources": [
+      "https://ventdelnord.tv:8080/escala/directe.m3u8"
+    ],
+    "approved_alternatives": []
+  },
+  {
     "key": "ch25",
     "name": "tvmataró",
     "group": "03 Televisió local catalana",
@@ -158,17 +216,6 @@
     "approved_alternatives": [
       "https://liveingesta118.cdnmedia.tv/m1tvlive/smil:live.smil/master.m3u8"
     ]
-  },
-  {
-    "key": "ch27",
-    "name": "Empordà TV",
-    "group": "03 Televisió local catalana",
-    "epg_id": "Xarxa_EmpordaTV.TV",
-    "logo": "https://graph.facebook.com/empordatv/picture?width=200&height=200",
-    "sources": [
-      "https://video3.lhdserver.es/empordatv2/live.m3u8"
-    ],
-    "approved_alternatives": []
   },
   {
     "key": "ch29",
@@ -197,17 +244,6 @@
     ]
   },
   {
-    "key": "ch33",
-    "name": "Canal 10 Empordà",
-    "group": "03 Televisió local catalana",
-    "epg_id": "Xarxa_Canal_10_Emporda.TV",
-    "logo": "https://graph.facebook.com/canal10emporda/picture?width=200&height=200",
-    "sources": [
-      "https://ventdelnord.tv:8080/escala/directe.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
     "key": "ch35",
     "name": "Badalona TV",
     "group": "03 Televisió local catalana",
@@ -232,42 +268,6 @@
     "approved_alternatives": [
       "https://liveingesta118.cdnmedia.tv/9tvlive/smil:live.smil/master.m3u8"
     ]
-  },
-  {
-    "key": "ch39",
-    "name": "Canal Reus TV",
-    "group": "03 Televisió local catalana",
-    "epg_id": "Xarxa_Canal_Reus_TV.TV",
-    "logo": "https://graph.facebook.com/canalreus.cat/picture?width=200&height=200",
-    "sources": [
-      "https://ingest2-video.streaming-pro.com/creus/stream/playlist.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
-    "key": "ch41",
-    "name": "TAC 12",
-    "group": "03 Televisió local catalana",
-    "epg_id": "Xarxa_TAC12.TV",
-    "logo": "https://graph.facebook.com/tacdotze/picture?width=200&height=200",
-    "sources": [
-      "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8",
-      "https://ingest1-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8"
-    ],
-    "approved_alternatives": [
-      "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8"
-    ]
-  },
-  {
-    "key": "ch43",
-    "name": "Canal Terrassa",
-    "group": "03 Televisió local catalana",
-    "epg_id": "Xarxa_Canal_Terrassa.TV",
-    "logo": "https://graph.facebook.com/canalterrassa/picture?width=200&height=200",
-    "sources": [
-      "https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8"
-    ],
-    "approved_alternatives": []
   },
   {
     "key": "ch45",
@@ -322,17 +322,6 @@
     ]
   },
   {
-    "key": "ch53",
-    "name": "La 1",
-    "group": "04 Espanya",
-    "epg_id": "La1.TV",
-    "logo": "https://graph.facebook.com/la1detve/picture?width=200&height=200",
-    "sources": [
-      "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
     "key": "ch55",
     "name": "La 2",
     "group": "04 Espanya",
@@ -345,17 +334,6 @@
     "approved_alternatives": [
       "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618"
     ]
-  },
-  {
-    "key": "ch57",
-    "name": "Canal 24 Horas",
-    "group": "04 Espanya",
-    "epg_id": "24Horas.TV",
-    "logo": "https://pbs.twimg.com/profile_images/1634293543987453954/mb1Rzmso_200x200.jpg",
-    "sources": [
-      "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8"
-    ],
-    "approved_alternatives": []
   },
   {
     "key": "ch59",
@@ -374,24 +352,24 @@
     ]
   },
   {
-    "key": "ch61",
-    "name": "Trece",
+    "key": "ch57",
+    "name": "Canal 24 Horas",
     "group": "04 Espanya",
-    "epg_id": "13.TV",
-    "logo": "https://graph.facebook.com/TRECEtves/picture?width=200&height=200",
+    "epg_id": "24Horas.TV",
+    "logo": "https://pbs.twimg.com/profile_images/1634293543987453954/mb1Rzmso_200x200.jpg",
     "sources": [
-      "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8"
+      "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8"
     ],
     "approved_alternatives": []
   },
   {
-    "key": "ch63",
-    "name": "Euronews (ES)",
-    "group": "05 Notícies internacionals",
-    "epg_id": "Euronews.TV",
-    "logo": "https://graph.facebook.com/es.euronews/picture?width=200&height=200",
+    "key": "ch53",
+    "name": "La 1",
+    "group": "04 Espanya",
+    "epg_id": "La1.TV",
+    "logo": "https://graph.facebook.com/la1detve/picture?width=200&height=200",
     "sources": [
-      "https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8"
+      "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8"
     ],
     "approved_alternatives": []
   },
@@ -403,6 +381,17 @@
     "logo": "https://graph.facebook.com/FRANCE24/picture?width=200&height=200",
     "sources": [
       "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
+    ],
+    "approved_alternatives": []
+  },
+  {
+    "key": "ch63",
+    "name": "Euronews (ES)",
+    "group": "05 Notícies internacionals",
+    "epg_id": "Euronews.TV",
+    "logo": "https://graph.facebook.com/es.euronews/picture?width=200&height=200",
+    "sources": [
+      "https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8"
     ],
     "approved_alternatives": []
   },
@@ -429,28 +418,6 @@
     "approved_alternatives": []
   },
   {
-    "key": "ch71",
-    "name": "CNN Headlines International (EN)",
-    "group": "05 Notícies internacionals",
-    "epg_id": "66c45c0de7f5e80008b82005",
-    "logo": "https://images.pluto.tv/channels/66c45c0de7f5e80008b82005/colorLogoPNG.png",
-    "sources": [
-      "https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
-    "key": "ch73",
-    "name": "Sky News (EN)",
-    "group": "05 Notícies internacionals",
-    "epg_id": "SkyNewsInternational.uk",
-    "logo": "https://graph.facebook.com/skynews/picture?width=200&height=200",
-    "sources": [
-      "https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/stream06/streamPlaylist.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
     "key": "ch75",
     "name": "Al Jazeera English",
     "group": "05 Notícies internacionals",
@@ -473,13 +440,13 @@
     "approved_alternatives": []
   },
   {
-    "key": "ch79",
-    "name": "NHK World Japan (EN)",
+    "key": "ch71",
+    "name": "CNN Headlines International (EN)",
     "group": "05 Notícies internacionals",
-    "epg_id": "NHKWorldJapan.jp",
-    "logo": "https://graph.facebook.com/nhkworld/picture?width=200&height=200",
+    "epg_id": "66c45c0de7f5e80008b82005",
+    "logo": "https://images.pluto.tv/channels/66c45c0de7f5e80008b82005/colorLogoPNG.png",
     "sources": [
-      "https://nhkworld.webcdn.stream.ne.jp/www11/nhkworld-tv/global/2003458/live.m3u8"
+      "https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8"
     ],
     "approved_alternatives": []
   },
@@ -495,13 +462,24 @@
     "approved_alternatives": []
   },
   {
-    "key": "ch83",
-    "name": "Teledeporte",
-    "group": "06 Esports",
-    "epg_id": "TDP.TV",
-    "logo": "https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200",
+    "key": "ch73",
+    "name": "Sky News (EN)",
+    "group": "05 Notícies internacionals",
+    "epg_id": "SkyNewsInternational.uk",
+    "logo": "https://graph.facebook.com/skynews/picture?width=200&height=200",
     "sources": [
-      "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8"
+      "https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/stream06/streamPlaylist.m3u8"
+    ],
+    "approved_alternatives": []
+  },
+  {
+    "key": "ch79",
+    "name": "NHK World Japan (EN)",
+    "group": "05 Notícies internacionals",
+    "epg_id": "NHKWorldJapan.jp",
+    "logo": "https://graph.facebook.com/nhkworld/picture?width=200&height=200",
+    "sources": [
+      "https://nhkworld.webcdn.stream.ne.jp/www11/nhkworld-tv/global/2003458/live.m3u8"
     ],
     "approved_alternatives": []
   },
@@ -528,17 +506,6 @@
     "approved_alternatives": []
   },
   {
-    "key": "ch89",
-    "name": "Real Madrid TV (ES)",
-    "group": "06 Esports",
-    "epg_id": "RMTV.TV",
-    "logo": "https://graph.facebook.com/RealMadrid/picture?width=200&height=200",
-    "sources": [
-      "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
     "key": "ch91",
     "name": "Tennis Channel",
     "group": "06 Esports",
@@ -546,6 +513,17 @@
     "logo": "https://images.pluto.tv/channels/6a43c8e19d516ba88f728627/colorLogoPNG.png",
     "sources": [
       "https://jmp2.uk/plu-6a43c8e19d516ba88f728627.m3u8"
+    ],
+    "approved_alternatives": []
+  },
+  {
+    "key": "ch99",
+    "name": "Red Bull TV (EN)",
+    "group": "06 Esports",
+    "epg_id": "RedBullTV.at@EUMENA",
+    "logo": "https://pbs.twimg.com/profile_images/626481857161375748/OeXi9avz_200x200.png",
+    "sources": [
+      "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
     ],
     "approved_alternatives": []
   },
@@ -583,13 +561,13 @@
     "approved_alternatives": []
   },
   {
-    "key": "ch99",
-    "name": "Red Bull TV (EN)",
+    "key": "ch83",
+    "name": "Teledeporte",
     "group": "06 Esports",
-    "epg_id": "RedBullTV.at@EUMENA",
-    "logo": "https://pbs.twimg.com/profile_images/626481857161375748/OeXi9avz_200x200.png",
+    "epg_id": "TDP.TV",
+    "logo": "https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200",
     "sources": [
-      "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+      "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8"
     ],
     "approved_alternatives": []
   },
@@ -601,6 +579,17 @@
     "logo": "https://graph.facebook.com/som3Cat/picture?width=200&height=200",
     "sources": [
       "https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8"
+    ],
+    "approved_alternatives": []
+  },
+  {
+    "key": "ch119",
+    "name": "TVE Star HD",
+    "group": "07 Sèries",
+    "epg_id": "TVE_STAR.TV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Star_TVE_2026.svg",
+    "sources": [
+      "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8"
     ],
     "approved_alternatives": []
   },
@@ -627,17 +616,6 @@
     "approved_alternatives": []
   },
   {
-    "key": "ch107",
-    "name": "BBC Drama (Rakuten ES)",
-    "group": "07 Sèries",
-    "epg_id": "BBCDrama.uk@Spain",
-    "logo": "https://i.imgur.com/HctHhLL.png",
-    "sources": [
-      "https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
     "key": "ch109",
     "name": "Poirot & Miss Marple",
     "group": "07 Sèries",
@@ -660,17 +638,6 @@
     "approved_alternatives": []
   },
   {
-    "key": "ch113",
-    "name": "Rookie Blue",
-    "group": "07 Sèries",
-    "epg_id": "6745f0643a61d40008a61510",
-    "logo": "https://images.pluto.tv/channels/6745f0643a61d40008a61510/colorLogoPNG.png",
-    "sources": [
-      "https://jmp2.uk/plu-6745f0643a61d40008a61510.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
     "key": "ch115",
     "name": "Embrujadas",
     "group": "07 Sèries",
@@ -682,6 +649,17 @@
     "approved_alternatives": []
   },
   {
+    "key": "ch113",
+    "name": "Rookie Blue",
+    "group": "07 Sèries",
+    "epg_id": "6745f0643a61d40008a61510",
+    "logo": "https://images.pluto.tv/channels/6745f0643a61d40008a61510/colorLogoPNG.png",
+    "sources": [
+      "https://jmp2.uk/plu-6745f0643a61d40008a61510.m3u8"
+    ],
+    "approved_alternatives": []
+  },
+  {
     "key": "ch117",
     "name": "Al salir de clase",
     "group": "07 Sèries",
@@ -689,72 +667,6 @@
     "logo": "https://images.pluto.tv/channels/65b91e530d9ab40008340d8d/colorLogoPNG.png",
     "sources": [
       "https://jmp2.uk/plu-65b91e530d9ab40008340d8d.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
-    "key": "ch119",
-    "name": "TVE Star HD",
-    "group": "07 Sèries",
-    "epg_id": "TVE_STAR.TV",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Star_TVE_2026.svg",
-    "sources": [
-      "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
-    "key": "ch121",
-    "name": "Rakuten TV Pel·lícules Top",
-    "group": "08 Cinema",
-    "epg_id": "RakutenTVTopMovies.es",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "sources": [
-      "https://top-movies-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5983/master.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
-    "key": "ch123",
-    "name": "Rakuten TV Cine Español",
-    "group": "08 Cinema",
-    "epg_id": "",
-    "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/294f65bc-fa27-494d-9cb5-423260b7e875.jpeg",
-    "sources": [
-      "https://spanish-cinema-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6196/master.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
-    "key": "ch125",
-    "name": "Rakuten TV Acció",
-    "group": "08 Cinema",
-    "epg_id": "RakutenTVActionMovies.es",
-    "logo": "https://i.imgur.com/uMcwx2p.jpg",
-    "sources": [
-      "https://a9c57ec7ec5e4b7daeacc6316a0bb404.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6069/master.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
-    "key": "ch127",
-    "name": "Rakuten TV Comèdia",
-    "group": "08 Cinema",
-    "epg_id": "RakutenTVComedyMovies.es",
-    "logo": "https://i.imgur.com/eQKFgpa.png",
-    "sources": [
-      "https://71db867f03ce4d71a29e92155f07ab87.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6180/master.m3u8"
-    ],
-    "approved_alternatives": []
-  },
-  {
-    "key": "ch129",
-    "name": "Rakuten TV Drama",
-    "group": "08 Cinema",
-    "epg_id": "RakutenTVDramaMovies.es",
-    "logo": "https://i.imgur.com/Meew6eX.png",
-    "sources": [
-      "https://a7089c89d85f453d850c4a1518b43076.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6092/master.m3u8"
     ],
     "approved_alternatives": []
   },
