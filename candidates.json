@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T16:33:22.430990+00:00",
+  "checked_at": "2026-12-07T19:12:56.247799+00:00",
   "errors": [],
   "candidates": [
     {
@@ -93,75 +93,12 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "Clan",
-      "url": "https://ztnr.rtve.es/ztnr/5466990.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch59",
-      "logo": "https://graph.facebook.com/clantve/picture?width=200&height=200",
-      "epg_id": "Clan.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Clan",
-      "url": "https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch59",
-      "logo": "https://graph.facebook.com/clantve/picture?width=200&height=200",
-      "epg_id": "Clan.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Clan",
-      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch59",
-      "logo": "https://graph.facebook.com/clantve/picture?width=200&height=200",
-      "epg_id": "Clan.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Esport3",
-      "url": "https://directes-tv-es.3catdirectes.cat/live-origin/esport3-hls/master.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch5",
-      "logo": "https://graph.facebook.com/Esport3/picture?width=200&height=200",
-      "epg_id": "E3.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "La 1",
       "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "existing_key": "ch53",
       "logo": "https://graph.facebook.com/la1detve/picture?width=200&height=200",
       "epg_id": "La1.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "La 1 Catalunya",
-      "url": "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch11",
-      "logo": "https://graph.facebook.com/la1detve/picture?width=200&height=200",
-      "epg_id": "La1_CAT.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "La 2",
-      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch55",
-      "logo": "https://graph.facebook.com/la2detve/picture?width=200&height=200",
-      "epg_id": "La2.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "TAC 12",
-      "url": "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch41",
-      "logo": "https://graph.facebook.com/tacdotze/picture?width=200&height=200",
-      "epg_id": "Xarxa_TAC12.TV",
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
@@ -174,57 +111,12 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "TRECE",
-      "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch61",
-      "logo": "https://graph.facebook.com/TRECEtves/picture?width=200&height=200",
-      "epg_id": "13.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "TV3",
-      "url": "https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch1",
-      "logo": "https://pbs.twimg.com/profile_images/1269286508625891328/rVes9BS__200x200.png",
-      "epg_id": "TV3.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "TV3",
       "url": "https://directes-tv-int-dev.3catdirectes.cat/live-content/tv3-uhd-cmaf/master.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "existing_key": "ch1",
       "logo": "https://pbs.twimg.com/profile_images/1269286508625891328/rVes9BS__200x200.png",
       "epg_id": "TV3.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "TV3 CAT",
-      "url": "https://directes-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch15",
-      "logo": "https://pbs.twimg.com/profile_images/1269286508625891328/rVes9BS__200x200.png",
-      "epg_id": "TVC.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "TV3 CAT",
-      "url": "https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch15",
-      "logo": "https://pbs.twimg.com/profile_images/1269286508625891328/rVes9BS__200x200.png",
-      "epg_id": "TVC.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "À Punt",
-      "url": "https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": "ch17",
-      "logo": "https://graph.facebook.com/apuntmedia/picture?width=200&height=200",
-      "epg_id": "APUNT.TV",
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
@@ -517,7 +409,7 @@
     },
     {
       "name": "33TV",
-      "url": "https://limited43.todostreaming.es/live/simbana-livestream.m3u8",
+      "url": "https://video.latinostv.es/hls/live/33tv.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "existing_key": null,
       "logo": "https://graph.facebook.com/33Television/picture?width=200&height=200",
@@ -1416,15 +1308,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "Canal 2000",
-      "url": "http://canal2000.berkano-systems.net/streaming/streams/canal2000-720p.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": null,
-      "logo": "https://graph.facebook.com/canal2000/picture?width=200&height=200",
-      "epg_id": "",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "Canal 2000 (720p) [Not 24/7]",
       "url": "http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8",
       "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
@@ -1686,33 +1569,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "Canal Taronja Anoia",
-      "url": "https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": null,
-      "logo": "https://graph.facebook.com/canaltaronjaanoia/picture?width=200&height=200",
-      "epg_id": "Xarxa_Canal_Taronja_Anoia.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Canal Taronja Central",
-      "url": "https://ingest1-video.streaming-pro.com/canaltaronja/central/playlist.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": null,
-      "logo": "https://graph.facebook.com/taronja.cat/picture?width=200&height=200",
-      "epg_id": "Xarxa_Canal_Taronja_Central.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Canal Taronja Osona i Moianès",
-      "url": "https://ingest1-video.streaming-pro.com/canaltaronja/osona/playlist.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": null,
-      "logo": "https://graph.facebook.com/TaronjaTV/picture?width=200&height=200",
-      "epg_id": "",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "CanalCosta",
       "url": "https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -1728,15 +1584,6 @@
       "existing_key": null,
       "logo": "https://i.imgur.com/tbboALa.png",
       "epg_id": "CancioneroTV.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Castilla-La Mancha Media (CMM)",
-      "url": "https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/a.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": null,
-      "logo": "https://graph.facebook.com/CMMediaes/picture?width=200&height=200",
-      "epg_id": "CMM.TV",
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
@@ -5538,6 +5385,15 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
+      "name": "TRECE",
+      "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8",
+      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
+      "existing_key": null,
+      "logo": "https://graph.facebook.com/TRECEtves/picture?width=200&height=200",
+      "epg_id": "13.TV",
+      "review": "pending; identity, rights, language and quality unverified"
+    },
+    {
       "name": "Trece (Spain) (576p)",
       "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8",
       "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
@@ -5706,15 +5562,6 @@
       "existing_key": null,
       "logo": "https://pbs.twimg.com/profile_images/1777371033835569152/vuHm8KUZ_200x200.jpg",
       "epg_id": "TVR.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "TV Sabadell - Vallès",
-      "url": "https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": null,
-      "logo": "https://graph.facebook.com/tvsabadellvalles/picture?width=200&height=200",
-      "epg_id": "Xarxa_TV_Sabadell_Valles.TV",
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
@@ -6120,15 +5967,6 @@
       "existing_key": null,
       "logo": "https://graph.facebook.com/vmlatinocr/picture?width=200&height=200",
       "epg_id": "",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "VOTV",
-      "url": "https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8",
-      "source": "https://www.tdtchannels.com/lists/tv.m3u8",
-      "existing_key": null,
-      "logo": "https://graph.facebook.com/votv.cat/picture?width=200&height=200",
-      "epg_id": "Xarxa_VOTV.TV",
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
