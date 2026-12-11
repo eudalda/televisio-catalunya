@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-10T22:34:43.334151+00:00",
+  "checked_at": "2026-12-11T23:24:20.628240+00:00",
   "total": 63,
-  "operational": 48,
+  "operational": 47,
   "full_hd": 21,
   "epg_covered": 54,
   "logos": 63,
@@ -14,7 +14,7 @@
       "key": "ch1",
       "channel": "TV3",
       "group": "01 Catalunya",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [
         {
           "url": "https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8",
@@ -25,7 +25,7 @@
       ],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 24
+      "epg_programmes": 22
     },
     {
       "ok": true,
@@ -40,7 +40,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 7.3,
+      "probe_seconds": 14.6,
       "reason": "",
       "detail": "",
       "key": "ch3",
@@ -50,7 +50,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 19
+      "epg_programmes": 17
     },
     {
       "ok": false,
@@ -59,7 +59,7 @@
       "key": "ch5",
       "channel": "Esport3",
       "group": "01 Catalunya",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [
         {
           "url": "https://directes-tv-es.3catdirectes.cat/live-origin/esport3-hls/master.m3u8",
@@ -70,7 +70,7 @@
       ],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 15
+      "epg_programmes": 34
     },
     {
       "ok": false,
@@ -79,7 +79,7 @@
       "key": "ch7",
       "channel": "SX3 / 33",
       "group": "01 Catalunya",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [
         {
           "url": "https://directes-tv-cat.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8",
@@ -90,7 +90,7 @@
       ],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 49
+      "epg_programmes": 47
     },
     {
       "ok": false,
@@ -98,11 +98,11 @@
       "key": "ch9",
       "channel": "La 2 Catalunya / La 2Cat",
       "group": "01 Catalunya",
-      "failure_streak": 3,
+      "failure_streak": 4,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 3
+      "epg_programmes": 33
     },
     {
       "ok": false,
@@ -110,7 +110,7 @@
       "key": "ch11",
       "channel": "La 1 Catalunya",
       "group": "01 Catalunya",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [
         {
           "url": "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8",
@@ -120,7 +120,7 @@
       ],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 20
+      "epg_programmes": 23
     },
     {
       "ok": true,
@@ -135,7 +135,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 7.5,
+      "probe_seconds": 7.9,
       "reason": "",
       "detail": "",
       "key": "ch13",
@@ -145,7 +145,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 76
+      "epg_programmes": 67
     },
     {
       "ok": true,
@@ -160,7 +160,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 4.8,
+      "probe_seconds": 7.1,
       "reason": "",
       "detail": "",
       "key": "ch15",
@@ -170,7 +170,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 24
+      "epg_programmes": 22
     },
     {
       "ok": true,
@@ -186,10 +186,10 @@
         720,
         1080
       ],
-      "bitrate": "9736845",
-      "probe_seconds": 3.5,
+      "bitrate": "10072383",
+      "probe_seconds": 3.0,
       "reason": "",
-      "detail": "[NULL @ 0x5d3c615cfa40] Invalid NAL unit size (37803 > 16630).\n[NULL @ 0x5d3c615cfa40] missing picture in access unit with size 16743\n[NULL @ 0x5d3c60a7b480] Invalid NAL unit size (18006 > 555).\n[NULL @ 0x5d3c60a7b480] missing picture in access unit with size 668\n[NULL @ 0x5d3c60a7d3c0] Invalid NAL unit size (19813 > 4424).\n[NULL @ 0x5d3c60a7d3c0] missing picture in access unit with size 4537\n[NULL @ 0x5d3c604d2e00] Invalid NAL unit size (7682 > 5853).\n[NULL @ 0x5d3c604d2e00] missing picture in access unit with size 5966\n",
+      "detail": "[NULL @ 0x56c3914c4b40] Invalid NAL unit size (41637 > 3287).\n[NULL @ 0x56c3914c4b40] missing picture in access unit with size 3400\n[NULL @ 0x56c3908a8180] Invalid NAL unit size (90 > 78).\n[NULL @ 0x56c3908a8180] missing picture in access unit with size 98\n[NULL @ 0x56c38ff90ec0] Invalid NAL unit size (9180 > 373).\n[NULL @ 0x56c38ff90ec0] missing picture in access unit with size 486\n[NULL @ 0x56c390eb6dc0] Invalid NAL unit size (27857 > 12764).\n[NULL @ 0x56c390eb6dc0] missing picture in access unit with size 12877\n",
       "key": "ch17",
       "channel": "À Punt",
       "group": "02 País Valencià, Illes Balears i Andorra",
@@ -197,20 +197,20 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 26
+      "epg_programmes": 39
     },
     {
       "ok": false,
       "reason": "no s'ha detectat vídeo i àudio",
-      "detail": "[tcp @ 0x59df73f86300] Failed to resolve hostname ibsatiphone.ib3tv.com: Name or service not known\nhttp://ibsatiphone.ib3tv.com/iphoneliveIB3/IB3/bitrate_3.m3u8: Input/output error\n",
+      "detail": "[tcp @ 0x5e0d988f1300] Failed to resolve hostname ibsatiphone.ib3tv.com: Name or service not known\nhttp://ibsatiphone.ib3tv.com/iphoneliveIB3/IB3/bitrate_3.m3u8: Input/output error\n",
       "key": "ch19",
       "channel": "IB3 (enllaç antic, a provar)",
       "group": "02 País Valencià, Illes Balears i Andorra",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 29
+      "epg_programmes": 33
     },
     {
       "ok": true,
@@ -225,7 +225,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 3.9,
+      "probe_seconds": 5.2,
       "reason": "",
       "detail": "",
       "key": "ch21",
@@ -235,7 +235,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 47
+      "epg_programmes": 35
     },
     {
       "ok": true,
@@ -251,9 +251,9 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 8.4,
+      "probe_seconds": 6.8,
       "reason": "",
-      "detail": "",
+      "detail": "[null @ 0x587ace8f9a40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1 >= 1\n[null @ 0x587ace8f9a40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 51 >= 51\n[null @ 0x587ace8f9a40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 101 >= 101\n[null @ 0x587ace8f9a40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 151 >= 151\n[null @ 0x587ace8f9a40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 201 >= 201\n",
       "key": "ch23",
       "channel": "betevé",
       "group": "03 Televisió local catalana",
@@ -261,7 +261,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 37
+      "epg_programmes": 39
     },
     {
       "ok": true,
@@ -274,9 +274,9 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 1.8,
+      "probe_seconds": 2.0,
       "reason": "",
-      "detail": "[NULL @ 0x61c56bf71e80] non-existing SPS 0 referenced in buffering period\n[h264 @ 0x61c56c8215c0] non-existing SPS 0 referenced in buffering period\n",
+      "detail": "[NULL @ 0x630935cb3b00] non-existing SPS 0 referenced in buffering period\n[h264 @ 0x6309356744c0] non-existing SPS 0 referenced in buffering period\n",
       "key": "ch27",
       "channel": "Empordà TV",
       "group": "03 Televisió local catalana",
@@ -284,7 +284,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 28
+      "epg_programmes": 36
     },
     {
       "ok": true,
@@ -294,10 +294,11 @@
       "audio_codec": "aac",
       "fps": "25/1",
       "available_heights": [
+        720,
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 1.7,
+      "probe_seconds": 1.6,
       "reason": "",
       "detail": "",
       "key": "ch41",
@@ -307,7 +308,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 74
+      "epg_programmes": 61
     },
     {
       "ok": true,
@@ -320,7 +321,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 2.3,
+      "probe_seconds": 2.5,
       "reason": "",
       "detail": "",
       "key": "ch39",
@@ -330,7 +331,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 69
+      "epg_programmes": 52
     },
     {
       "ok": true,
@@ -343,7 +344,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 2.0,
+      "probe_seconds": 2.1,
       "reason": "",
       "detail": "",
       "key": "ch43",
@@ -353,7 +354,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 68
+      "epg_programmes": 58
     },
     {
       "ok": true,
@@ -366,7 +367,7 @@
         360
       ],
       "bitrate": null,
-      "probe_seconds": 3.3,
+      "probe_seconds": 3.5,
       "reason": "",
       "detail": "",
       "key": "ch33",
@@ -376,7 +377,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 48
+      "epg_programmes": 38
     },
     {
       "ok": false,
@@ -385,7 +386,7 @@
       "key": "ch29",
       "channel": "TV Girona",
       "group": "03 Televisió local catalana",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [
         {
           "url": "http://ventdelnord.tv:8080/girona/directe.m3u8",
@@ -396,7 +397,7 @@
       ],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 14
+      "epg_programmes": 58
     },
     {
       "ok": false,
@@ -405,7 +406,7 @@
       "key": "ch31",
       "channel": "TV Costa Brava",
       "group": "03 Televisió local catalana",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [
         {
           "url": "https://liveingesta118.cdnmedia.tv/costabravatvlive/smil:live.smil/master.m3u8",
@@ -416,7 +417,7 @@
       ],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 34
+      "epg_programmes": 31
     },
     {
       "ok": false,
@@ -425,7 +426,7 @@
       "key": "ch35",
       "channel": "Badalona TV",
       "group": "03 Televisió local catalana",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [
         {
           "url": "https://liveingesta118.cdnmedia.tv/badalonatvlive/smil:live.smil/master.m3u8",
@@ -436,7 +437,7 @@
       ],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 60
+      "epg_programmes": 50
     },
     {
       "ok": false,
@@ -445,7 +446,7 @@
       "key": "ch45",
       "channel": "Lleida TV",
       "group": "03 Televisió local catalana",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [
         {
           "url": "https://liveingesta118.cdnmedia.tv/lleidatvlive/smil:live.smil/master.m3u8",
@@ -456,7 +457,7 @@
       ],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 53
+      "epg_programmes": 35
     },
     {
       "ok": true,
@@ -479,7 +480,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 17
+      "epg_programmes": 4
     },
     {
       "ok": true,
@@ -492,11 +493,34 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 2.5,
+      "probe_seconds": 2.3,
       "reason": "",
       "detail": "",
       "key": "local_tdt_2",
       "channel": "TV Sabadell - Vallès",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 49
+    },
+    {
+      "ok": true,
+      "height": 1080,
+      "width": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "25/1",
+      "available_heights": [
+        1080
+      ],
+      "bitrate": null,
+      "probe_seconds": 1.9,
+      "reason": "",
+      "detail": "",
+      "key": "local_tdt_3",
+      "channel": "Canal Taronja Central",
       "group": "03 Televisió local catalana",
       "failure_streak": 0,
       "alternative_tests": [],
@@ -515,30 +539,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 2.5,
-      "reason": "",
-      "detail": "",
-      "key": "local_tdt_3",
-      "channel": "Canal Taronja Central",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 66
-    },
-    {
-      "ok": true,
-      "height": 1080,
-      "width": 1920,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "25/1",
-      "available_heights": [
-        1080
-      ],
-      "bitrate": null,
-      "probe_seconds": 2.3,
+      "probe_seconds": 1.8,
       "reason": "",
       "detail": "",
       "key": "local_tdt_4",
@@ -548,7 +549,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 34
+      "epg_programmes": 18
     },
     {
       "ok": true,
@@ -561,7 +562,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 2.3,
+      "probe_seconds": 1.9,
       "reason": "",
       "detail": "",
       "key": "local_tdt_5",
@@ -588,9 +589,9 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 1.8,
+      "probe_seconds": 3.2,
       "reason": "",
-      "detail": "[null @ 0x573aacc17a40] Application provided invalid, non monotonically increasing dts to muxer in stream 1: 192 >= 192\n",
+      "detail": "",
       "key": "ch55",
       "channel": "La 2",
       "group": "04 Espanya",
@@ -598,7 +599,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 33
+      "epg_programmes": 30
     },
     {
       "ok": true,
@@ -615,7 +616,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 2.8,
+      "probe_seconds": 3.9,
       "reason": "",
       "detail": "",
       "key": "ch59",
@@ -625,7 +626,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 71
+      "epg_programmes": 61
     },
     {
       "ok": true,
@@ -640,7 +641,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 3.1,
+      "probe_seconds": 2.1,
       "reason": "",
       "detail": "",
       "key": "ch57",
@@ -650,7 +651,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 43
+      "epg_programmes": 60
     },
     {
       "ok": false,
@@ -658,11 +659,11 @@
       "key": "ch53",
       "channel": "La 1",
       "group": "04 Espanya",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 23
+      "epg_programmes": 24
     },
     {
       "ok": true,
@@ -675,9 +676,9 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 0.8,
+      "probe_seconds": 1.1,
       "reason": "",
-      "detail": "[null @ 0x5dbfbae4c200] Application provided invalid, non monotonically increasing dts to muxer in stream 1: 960 >= 960\n",
+      "detail": "[null @ 0x5af9e8af40c0] Application provided invalid, non monotonically increasing dts to muxer in stream 1: 448 >= 448\n",
       "key": "ch65",
       "channel": "France 24 (ES)",
       "group": "05 Notícies internacionals",
@@ -685,7 +686,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 119
+      "epg_programmes": 112
     },
     {
       "ok": true,
@@ -702,7 +703,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 5.8,
+      "probe_seconds": 6.3,
       "reason": "",
       "detail": "",
       "key": "ch63",
@@ -712,7 +713,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 115
+      "epg_programmes": 129
     },
     {
       "ok": true,
@@ -748,7 +749,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 1.0,
+      "probe_seconds": 0.5,
       "reason": "",
       "detail": "",
       "key": "ch69",
@@ -769,11 +770,12 @@
       "fps": "25/1",
       "available_heights": [
         240,
-        360,
+        480,
+        720,
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 2.6,
+      "probe_seconds": 5.1,
       "reason": "",
       "detail": "",
       "key": "ch75",
@@ -783,7 +785,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 46
+      "epg_programmes": 45
     },
     {
       "ok": true,
@@ -799,7 +801,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 1.1,
+      "probe_seconds": 1.9,
       "reason": "",
       "detail": "",
       "key": "ch77",
@@ -812,46 +814,30 @@
       "epg_programmes": 0
     },
     {
-      "ok": true,
-      "height": 720,
-      "width": 1280,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        240,
-        360,
-        480,
-        720
-      ],
-      "bitrate": null,
-      "probe_seconds": 2.0,
-      "reason": "",
-      "detail": "",
+      "ok": false,
+      "reason": "TimeoutExpired",
       "key": "ch71",
       "channel": "CNN Headlines International (EN)",
       "group": "05 Notícies internacionals",
-      "failure_streak": 0,
+      "failure_streak": 1,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 15
+      "epg_programmes": 14
     },
     {
       "ok": true,
-      "height": 720,
-      "width": 1280,
+      "height": 684,
+      "width": 1216,
       "video_codec": "h264",
       "audio_codec": "aac",
       "fps": "30/1",
       "available_heights": [
-        240,
-        360,
-        480,
-        720
+        576,
+        684
       ],
       "bitrate": null,
-      "probe_seconds": 2.9,
+      "probe_seconds": 2.0,
       "reason": "",
       "detail": "",
       "key": "ch81",
@@ -861,16 +847,16 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 20
+      "epg_programmes": 19
     },
     {
       "ok": false,
       "reason": "no s'ha detectat vídeo i àudio",
-      "detail": "",
+      "detail": "https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/stream06/streamPlaylist.m3u8: Server returned 403 Forbidden (access denied)\n",
       "key": "ch73",
       "channel": "Sky News (EN)",
       "group": "05 Notícies internacionals",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
@@ -883,7 +869,7 @@
       "key": "ch79",
       "channel": "NHK World Japan (EN)",
       "group": "05 Notícies internacionals",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
@@ -903,7 +889,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 3.2,
+      "probe_seconds": 3.4,
       "reason": "",
       "detail": "",
       "key": "ch85",
@@ -929,7 +915,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 1.8,
+      "probe_seconds": 2.4,
       "reason": "",
       "detail": "",
       "key": "ch87",
@@ -947,13 +933,13 @@
       "width": 1216,
       "video_codec": "h264",
       "audio_codec": "aac",
-      "fps": "0/0",
+      "fps": "30/1",
       "available_heights": [
         576,
         684
       ],
-      "bitrate": "99750",
-      "probe_seconds": 2.4,
+      "bitrate": null,
+      "probe_seconds": 2.8,
       "reason": "",
       "detail": "",
       "key": "ch91",
@@ -963,7 +949,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 28
+      "epg_programmes": 26
     },
     {
       "ok": false,
@@ -972,7 +958,7 @@
       "key": "ch99",
       "channel": "Red Bull TV (EN)",
       "group": "06 Esports",
-      "failure_streak": 2,
+      "failure_streak": 3,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
@@ -992,7 +978,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 2.8,
+      "probe_seconds": 2.0,
       "reason": "",
       "detail": "",
       "key": "ch93",
@@ -1002,7 +988,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 22
+      "epg_programmes": 21
     },
     {
       "ok": true,
@@ -1018,7 +1004,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 2.3,
+      "probe_seconds": 3.2,
       "reason": "",
       "detail": "",
       "key": "ch95",
@@ -1028,7 +1014,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 20
+      "epg_programmes": 14
     },
     {
       "ok": true,
@@ -1054,7 +1040,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 28
+      "epg_programmes": 27
     },
     {
       "ok": false,
@@ -1062,11 +1048,11 @@
       "key": "ch83",
       "channel": "Teledeporte",
       "group": "06 Esports",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 39
+      "epg_programmes": 31
     },
     {
       "ok": true,
@@ -1081,7 +1067,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 7.8,
+      "probe_seconds": 9.7,
       "reason": "",
       "detail": "",
       "key": "ch101",
@@ -1104,7 +1090,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 0.5,
+      "probe_seconds": 0.3,
       "reason": "",
       "detail": "",
       "key": "ch119",
@@ -1114,7 +1100,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 30
+      "epg_programmes": 28
     },
     {
       "ok": true,
@@ -1131,7 +1117,7 @@
         684
       ],
       "bitrate": null,
-      "probe_seconds": 2.0,
+      "probe_seconds": 3.5,
       "reason": "",
       "detail": "",
       "key": "ch103",
@@ -1141,7 +1127,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 14
+      "epg_programmes": 13
     },
     {
       "ok": true,
@@ -1157,7 +1143,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 2.7,
+      "probe_seconds": 4.0,
       "reason": "",
       "detail": "",
       "key": "ch105",
@@ -1167,7 +1153,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 15
+      "epg_programmes": 16
     },
     {
       "ok": true,
@@ -1184,7 +1170,7 @@
         684
       ],
       "bitrate": null,
-      "probe_seconds": 2.1,
+      "probe_seconds": 3.1,
       "reason": "",
       "detail": "",
       "key": "ch109",
@@ -1194,7 +1180,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 11
+      "epg_programmes": 12
     },
     {
       "ok": true,
@@ -1210,7 +1196,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 2.2,
+      "probe_seconds": 2.3,
       "reason": "",
       "detail": "",
       "key": "ch111",
@@ -1237,7 +1223,7 @@
         684
       ],
       "bitrate": null,
-      "probe_seconds": 1.7,
+      "probe_seconds": 2.1,
       "reason": "",
       "detail": "",
       "key": "ch115",
@@ -1247,7 +1233,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 18
+      "epg_programmes": 16
     },
     {
       "ok": true,
@@ -1264,7 +1250,7 @@
         684
       ],
       "bitrate": null,
-      "probe_seconds": 2.2,
+      "probe_seconds": 2.8,
       "reason": "",
       "detail": "",
       "key": "ch113",
@@ -1291,7 +1277,7 @@
         684
       ],
       "bitrate": null,
-      "probe_seconds": 1.9,
+      "probe_seconds": 2.9,
       "reason": "",
       "detail": "",
       "key": "ch117",
@@ -1301,12 +1287,12 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 32
+      "epg_programmes": 30
     },
     {
       "ok": true,
-      "height": 684,
-      "width": 1216,
+      "height": 720,
+      "width": 1280,
       "video_codec": "h264",
       "audio_codec": "aac",
       "fps": "30/1",
@@ -1314,11 +1300,10 @@
         240,
         360,
         480,
-        576,
-        684
+        720
       ],
       "bitrate": null,
-      "probe_seconds": 2.9,
+      "probe_seconds": 2.5,
       "reason": "",
       "detail": "",
       "key": "ch131",
@@ -1328,7 +1313,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 8
+      "epg_programmes": 7
     },
     {
       "ok": true,
@@ -1345,7 +1330,7 @@
         684
       ],
       "bitrate": null,
-      "probe_seconds": 1.9,
+      "probe_seconds": 2.1,
       "reason": "",
       "detail": "",
       "key": "ch133",
@@ -1355,7 +1340,33 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 9
+      "epg_programmes": 8
+    },
+    {
+      "ok": true,
+      "height": 720,
+      "width": 1280,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "30/1",
+      "available_heights": [
+        240,
+        360,
+        480,
+        720
+      ],
+      "bitrate": null,
+      "probe_seconds": 2.1,
+      "reason": "",
+      "detail": "",
+      "key": "ch135",
+      "channel": "Pluto TV Cine de autor",
+      "group": "08 Cinema",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 7
     },
     {
       "ok": true,
@@ -1372,32 +1383,6 @@
       ],
       "bitrate": null,
       "probe_seconds": 2.8,
-      "reason": "",
-      "detail": "",
-      "key": "ch135",
-      "channel": "Pluto TV Cine de autor",
-      "group": "08 Cinema",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 8
-    },
-    {
-      "ok": true,
-      "height": 720,
-      "width": 1280,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        240,
-        360,
-        480,
-        720
-      ],
-      "bitrate": null,
-      "probe_seconds": 1.7,
       "reason": "",
       "detail": "",
       "key": "ch137",
@@ -1423,7 +1408,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 2.3,
+      "probe_seconds": 2.5,
       "reason": "",
       "detail": "",
       "key": "ch139",
@@ -1433,7 +1418,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 9
+      "epg_programmes": 8
     },
     {
       "ok": true,
@@ -1448,7 +1433,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 7.2,
+      "probe_seconds": 11.4,
       "reason": "",
       "detail": "",
       "key": "ch141",
