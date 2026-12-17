@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-16T17:10:29.593334+00:00",
+  "checked_at": "2026-12-17T12:57:36.027227+00:00",
   "total": 63,
-  "operational": 47,
-  "full_hd": 20,
+  "operational": 48,
+  "full_hd": 21,
   "epg_covered": 52,
   "logos": 63,
   "epg_errors": [],
@@ -14,7 +14,7 @@
       "key": "ch1",
       "channel": "TV3",
       "group": "01 Catalunya",
-      "failure_streak": 14,
+      "failure_streak": 15,
       "alternative_tests": [
         {
           "url": "https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8",
@@ -25,7 +25,7 @@
       ],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 31
+      "epg_programmes": 36
     },
     {
       "ok": true,
@@ -40,7 +40,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 14.8,
+      "probe_seconds": 17.9,
       "reason": "",
       "detail": "",
       "key": "ch3",
@@ -50,7 +50,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 25
+      "epg_programmes": 27
     },
     {
       "ok": false,
@@ -59,7 +59,7 @@
       "key": "ch5",
       "channel": "Esport3",
       "group": "01 Catalunya",
-      "failure_streak": 14,
+      "failure_streak": 15,
       "alternative_tests": [
         {
           "url": "https://directes-tv-es.3catdirectes.cat/live-origin/esport3-hls/master.m3u8",
@@ -70,7 +70,7 @@
       ],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 44
+      "epg_programmes": 59
     },
     {
       "ok": false,
@@ -79,7 +79,7 @@
       "key": "ch7",
       "channel": "SX3 / 33",
       "group": "01 Catalunya",
-      "failure_streak": 14,
+      "failure_streak": 15,
       "alternative_tests": [
         {
           "url": "https://directes-tv-cat.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8",
@@ -90,7 +90,7 @@
       ],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 59
+      "epg_programmes": 67
     },
     {
       "ok": false,
@@ -98,7 +98,7 @@
       "key": "ch9",
       "channel": "La 2 Catalunya / La 2Cat",
       "group": "01 Catalunya",
-      "failure_streak": 2,
+      "failure_streak": 3,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
@@ -110,7 +110,7 @@
       "key": "ch11",
       "channel": "La 1 Catalunya",
       "group": "01 Catalunya",
-      "failure_streak": 14,
+      "failure_streak": 15,
       "alternative_tests": [
         {
           "url": "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8",
@@ -135,7 +135,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 9.4,
+      "probe_seconds": 9.5,
       "reason": "",
       "detail": "",
       "key": "ch13",
@@ -145,7 +145,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 105
+      "epg_programmes": 104
     },
     {
       "ok": true,
@@ -160,7 +160,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 5.5,
+      "probe_seconds": 10.0,
       "reason": "",
       "detail": "",
       "key": "ch15",
@@ -170,7 +170,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 31
+      "epg_programmes": 36
     },
     {
       "ok": true,
@@ -186,10 +186,10 @@
         720,
         1080
       ],
-      "bitrate": "9517240",
-      "probe_seconds": 4.6,
+      "bitrate": "9318930",
+      "probe_seconds": 4.1,
       "reason": "",
-      "detail": "[NULL @ 0x6455b822ce00] Invalid NAL unit size (57272 > 4153).\n[NULL @ 0x6455b822ce00] missing picture in access unit with size 4266\n[NULL @ 0x6455b7633640] Invalid NAL unit size (2480 > 1204).\n[NULL @ 0x6455b7633640] missing picture in access unit with size 1318\n[NULL @ 0x6455b6a16200] Invalid NAL unit size (3929 > 1648).\n[NULL @ 0x6455b6a16200] missing picture in access unit with size 1761\n[NULL @ 0x6455b6a170c0] Invalid NAL unit size (10846 > 2800).\n[NULL @ 0x6455b6a170c0] missing picture in access unit with size 2913\n",
+      "detail": "[NULL @ 0x5617dce64000] Invalid NAL unit size (16196 > 15442).\n[NULL @ 0x5617dce64000] missing picture in access unit with size 15555\n[NULL @ 0x5617dbd6c300] Invalid NAL unit size (6964 > 5009).\n[NULL @ 0x5617dbd6c300] missing picture in access unit with size 5122\n[NULL @ 0x5617dc8bbb80] Invalid NAL unit size (20090 > 1492).\n[NULL @ 0x5617dc8bbb80] missing picture in access unit with size 1605\n[NULL @ 0x5617dc30f000] Invalid NAL unit size (11481 > 4070).\n[NULL @ 0x5617dc30f000] missing picture in access unit with size 4183\n",
       "key": "ch17",
       "channel": "À Punt",
       "group": "02 País Valencià, Illes Balears i Andorra",
@@ -197,33 +197,45 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 33
+      "epg_programmes": 36
     },
     {
       "ok": false,
       "reason": "no s'ha detectat vídeo i àudio",
-      "detail": "[tcp @ 0x5f7333d02300] Failed to resolve hostname ibsatiphone.ib3tv.com: Name or service not known\nhttp://ibsatiphone.ib3tv.com/iphoneliveIB3/IB3/bitrate_3.m3u8: Input/output error\n",
+      "detail": "[tcp @ 0x55f1830b1300] Failed to resolve hostname ibsatiphone.ib3tv.com: Name or service not known\nhttp://ibsatiphone.ib3tv.com/iphoneliveIB3/IB3/bitrate_3.m3u8: Input/output error\n",
       "key": "ch19",
       "channel": "IB3 (enllaç antic, a provar)",
       "group": "02 País Valencià, Illes Balears i Andorra",
-      "failure_streak": 14,
+      "failure_streak": 15,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 34
+      "epg_programmes": 46
     },
     {
-      "ok": false,
-      "reason": "no s'ha detectat vídeo i àudio",
-      "detail": "https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8: Server returned 403 Forbidden (access denied)\n",
+      "ok": true,
+      "height": 1080,
+      "width": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "50/1",
+      "available_heights": [
+        480,
+        720,
+        1080
+      ],
+      "bitrate": null,
+      "probe_seconds": 4.1,
+      "reason": "",
+      "detail": "",
       "key": "ch21",
       "channel": "Andorra TV",
       "group": "02 País Valencià, Illes Balears i Andorra",
-      "failure_streak": 1,
+      "failure_streak": 0,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 52
+      "epg_programmes": 65
     },
     {
       "ok": true,
@@ -239,11 +251,276 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 5.6,
+      "probe_seconds": 4.9,
       "reason": "",
       "detail": "",
       "key": "ch23",
       "channel": "betevé",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 52
+    },
+    {
+      "ok": true,
+      "height": 1080,
+      "width": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "25/1",
+      "available_heights": [
+        1080
+      ],
+      "bitrate": null,
+      "probe_seconds": 2.8,
+      "reason": "",
+      "detail": "[NULL @ 0x55e9661b2e80] non-existing SPS 0 referenced in buffering period\n[h264 @ 0x55e966a625c0] non-existing SPS 0 referenced in buffering period\n",
+      "key": "ch27",
+      "channel": "Empordà TV",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 42
+    },
+    {
+      "ok": true,
+      "height": 1080,
+      "width": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "25/1",
+      "available_heights": [
+        720,
+        1080
+      ],
+      "bitrate": null,
+      "probe_seconds": 3.4,
+      "reason": "",
+      "detail": "",
+      "key": "ch41",
+      "channel": "TAC 12",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 60
+    },
+    {
+      "ok": true,
+      "height": 1080,
+      "width": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "25/1",
+      "available_heights": [
+        1080
+      ],
+      "bitrate": null,
+      "probe_seconds": 3.2,
+      "reason": "",
+      "detail": "",
+      "key": "ch39",
+      "channel": "Canal Reus TV",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 59
+    },
+    {
+      "ok": true,
+      "height": 720,
+      "width": 1280,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "30/1",
+      "available_heights": [
+        720
+      ],
+      "bitrate": null,
+      "probe_seconds": 2.9,
+      "reason": "",
+      "detail": "",
+      "key": "ch43",
+      "channel": "Canal Terrassa",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 55
+    },
+    {
+      "ok": true,
+      "height": 360,
+      "width": 640,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "25/1",
+      "available_heights": [
+        360
+      ],
+      "bitrate": null,
+      "probe_seconds": 4.7,
+      "reason": "",
+      "detail": "",
+      "key": "ch33",
+      "channel": "Canal 10 Empordà",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 47
+    },
+    {
+      "ok": false,
+      "reason": "no s'ha detectat vídeo i àudio",
+      "detail": "https://ventdelnord.tv:8080/girona/directe.m3u8: Server returned 404 Not Found\n",
+      "key": "ch29",
+      "channel": "TV Girona",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 15,
+      "alternative_tests": [
+        {
+          "url": "http://ventdelnord.tv:8080/girona/directe.m3u8",
+          "ok": false,
+          "reason": "no s'ha detectat vídeo i àudio",
+          "detail": "http://ventdelnord.tv:8080/girona/directe.m3u8: Connection reset by peer\n"
+        }
+      ],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 48
+    },
+    {
+      "ok": false,
+      "reason": "no s'ha detectat vídeo i àudio",
+      "detail": "https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8: Server returned 403 Forbidden (access denied)\n",
+      "key": "ch31",
+      "channel": "TV Costa Brava",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 15,
+      "alternative_tests": [
+        {
+          "url": "https://liveingesta118.cdnmedia.tv/costabravatvlive/smil:live.smil/master.m3u8",
+          "ok": false,
+          "reason": "no s'ha detectat vídeo i àudio",
+          "detail": "https://liveingesta118.cdnmedia.tv/costabravatvlive/smil:live.smil/master.m3u8: Server returned 403 Forbidden (access denied)\n"
+        }
+      ],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 23
+    },
+    {
+      "ok": false,
+      "reason": "no s'ha detectat vídeo i àudio",
+      "detail": "https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8?DVR: Server returned 403 Forbidden (access denied)\n",
+      "key": "ch35",
+      "channel": "Badalona TV",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 15,
+      "alternative_tests": [
+        {
+          "url": "https://liveingesta118.cdnmedia.tv/badalonatvlive/smil:live.smil/master.m3u8",
+          "ok": false,
+          "reason": "no s'ha detectat vídeo i àudio",
+          "detail": "https://liveingesta118.cdnmedia.tv/badalonatvlive/smil:live.smil/master.m3u8: Server returned 403 Forbidden (access denied)\n"
+        }
+      ],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 54
+    },
+    {
+      "ok": false,
+      "reason": "no s'ha detectat vídeo i àudio",
+      "detail": "https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8?DVR: Server returned 403 Forbidden (access denied)\n",
+      "key": "ch45",
+      "channel": "Lleida TV",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 15,
+      "alternative_tests": [
+        {
+          "url": "https://liveingesta118.cdnmedia.tv/lleidatvlive/smil:live.smil/master.m3u8",
+          "ok": false,
+          "reason": "no s'ha detectat vídeo i àudio",
+          "detail": "https://liveingesta118.cdnmedia.tv/lleidatvlive/smil:live.smil/master.m3u8: Server returned 403 Forbidden (access denied)\n"
+        }
+      ],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 42
+    },
+    {
+      "ok": true,
+      "height": 1080,
+      "width": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "25/1",
+      "available_heights": [
+        1080
+      ],
+      "bitrate": null,
+      "probe_seconds": 2.9,
+      "reason": "",
+      "detail": "",
+      "key": "local_tdt_1",
+      "channel": "VOTV",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 30
+    },
+    {
+      "ok": true,
+      "height": 1080,
+      "width": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "25/1",
+      "available_heights": [
+        1080
+      ],
+      "bitrate": null,
+      "probe_seconds": 3.6,
+      "reason": "",
+      "detail": "",
+      "key": "local_tdt_2",
+      "channel": "TV Sabadell - Vallès",
+      "group": "03 Televisió local catalana",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 43
+    },
+    {
+      "ok": true,
+      "height": 1080,
+      "width": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "25/1",
+      "available_heights": [
+        1080
+      ],
+      "bitrate": null,
+      "probe_seconds": 3.2,
+      "reason": "",
+      "detail": "",
+      "key": "local_tdt_3",
+      "channel": "Canal Taronja Central",
       "group": "03 Televisió local catalana",
       "failure_streak": 0,
       "alternative_tests": [],
@@ -264,271 +541,6 @@
       "bitrate": null,
       "probe_seconds": 2.9,
       "reason": "",
-      "detail": "[NULL @ 0x648746329b00] non-existing SPS 0 referenced in buffering period\n[h264 @ 0x648745cea4c0] non-existing SPS 0 referenced in buffering period\n",
-      "key": "ch27",
-      "channel": "Empordà TV",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 65
-    },
-    {
-      "ok": true,
-      "height": 1080,
-      "width": 1920,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "25/1",
-      "available_heights": [
-        720,
-        1080
-      ],
-      "bitrate": null,
-      "probe_seconds": 3.1,
-      "reason": "",
-      "detail": "",
-      "key": "ch41",
-      "channel": "TAC 12",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 91
-    },
-    {
-      "ok": true,
-      "height": 1080,
-      "width": 1920,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "25/1",
-      "available_heights": [
-        1080
-      ],
-      "bitrate": null,
-      "probe_seconds": 3.1,
-      "reason": "",
-      "detail": "",
-      "key": "ch39",
-      "channel": "Canal Reus TV",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 91
-    },
-    {
-      "ok": true,
-      "height": 720,
-      "width": 1280,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        720
-      ],
-      "bitrate": null,
-      "probe_seconds": 2.8,
-      "reason": "",
-      "detail": "",
-      "key": "ch43",
-      "channel": "Canal Terrassa",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 78
-    },
-    {
-      "ok": true,
-      "height": 360,
-      "width": 640,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "25/1",
-      "available_heights": [
-        360
-      ],
-      "bitrate": null,
-      "probe_seconds": 4.9,
-      "reason": "",
-      "detail": "",
-      "key": "ch33",
-      "channel": "Canal 10 Empordà",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 66
-    },
-    {
-      "ok": false,
-      "reason": "no s'ha detectat vídeo i àudio",
-      "detail": "https://ventdelnord.tv:8080/girona/directe.m3u8: Server returned 404 Not Found\n",
-      "key": "ch29",
-      "channel": "TV Girona",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 14,
-      "alternative_tests": [
-        {
-          "url": "http://ventdelnord.tv:8080/girona/directe.m3u8",
-          "ok": false,
-          "reason": "no s'ha detectat vídeo i àudio",
-          "detail": "http://ventdelnord.tv:8080/girona/directe.m3u8: Connection reset by peer\n"
-        }
-      ],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 56
-    },
-    {
-      "ok": false,
-      "reason": "no s'ha detectat vídeo i àudio",
-      "detail": "https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8: Server returned 403 Forbidden (access denied)\n",
-      "key": "ch31",
-      "channel": "TV Costa Brava",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 14,
-      "alternative_tests": [
-        {
-          "url": "https://liveingesta118.cdnmedia.tv/costabravatvlive/smil:live.smil/master.m3u8",
-          "ok": false,
-          "reason": "no s'ha detectat vídeo i àudio",
-          "detail": "https://liveingesta118.cdnmedia.tv/costabravatvlive/smil:live.smil/master.m3u8: Server returned 403 Forbidden (access denied)\n"
-        }
-      ],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 21
-    },
-    {
-      "ok": false,
-      "reason": "no s'ha detectat vídeo i àudio",
-      "detail": "https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8?DVR: Server returned 403 Forbidden (access denied)\n",
-      "key": "ch35",
-      "channel": "Badalona TV",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 14,
-      "alternative_tests": [
-        {
-          "url": "https://liveingesta118.cdnmedia.tv/badalonatvlive/smil:live.smil/master.m3u8",
-          "ok": false,
-          "reason": "no s'ha detectat vídeo i àudio",
-          "detail": "https://liveingesta118.cdnmedia.tv/badalonatvlive/smil:live.smil/master.m3u8: Server returned 403 Forbidden (access denied)\n"
-        }
-      ],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 80
-    },
-    {
-      "ok": false,
-      "reason": "no s'ha detectat vídeo i àudio",
-      "detail": "https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8?DVR: Server returned 403 Forbidden (access denied)\n",
-      "key": "ch45",
-      "channel": "Lleida TV",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 14,
-      "alternative_tests": [
-        {
-          "url": "https://liveingesta118.cdnmedia.tv/lleidatvlive/smil:live.smil/master.m3u8",
-          "ok": false,
-          "reason": "no s'ha detectat vídeo i àudio",
-          "detail": "https://liveingesta118.cdnmedia.tv/lleidatvlive/smil:live.smil/master.m3u8: Server returned 403 Forbidden (access denied)\n"
-        }
-      ],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 63
-    },
-    {
-      "ok": true,
-      "height": 1080,
-      "width": 1920,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "25/1",
-      "available_heights": [
-        1080
-      ],
-      "bitrate": null,
-      "probe_seconds": 2.8,
-      "reason": "",
-      "detail": "",
-      "key": "local_tdt_1",
-      "channel": "VOTV",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 18
-    },
-    {
-      "ok": true,
-      "height": 1080,
-      "width": 1920,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "25/1",
-      "available_heights": [
-        1080
-      ],
-      "bitrate": null,
-      "probe_seconds": 3.2,
-      "reason": "",
-      "detail": "",
-      "key": "local_tdt_2",
-      "channel": "TV Sabadell - Vallès",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 64
-    },
-    {
-      "ok": true,
-      "height": 1080,
-      "width": 1920,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "25/1",
-      "available_heights": [
-        1080
-      ],
-      "bitrate": null,
-      "probe_seconds": 2.9,
-      "reason": "",
-      "detail": "",
-      "key": "local_tdt_3",
-      "channel": "Canal Taronja Central",
-      "group": "03 Televisió local catalana",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 74
-    },
-    {
-      "ok": true,
-      "height": 1080,
-      "width": 1920,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "25/1",
-      "available_heights": [
-        1080
-      ],
-      "bitrate": null,
-      "probe_seconds": 2.7,
-      "reason": "",
       "detail": "",
       "key": "local_tdt_4",
       "channel": "Canal Taronja Anoia",
@@ -537,7 +549,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 61
+      "epg_programmes": 43
     },
     {
       "ok": true,
@@ -550,7 +562,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 2.8,
+      "probe_seconds": 2.6,
       "reason": "",
       "detail": "",
       "key": "local_tdt_5",
@@ -577,9 +589,9 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 2.8,
+      "probe_seconds": 3.4,
       "reason": "",
-      "detail": "[null @ 0x62da6096eb80] Application provided invalid, non monotonically increasing dts to muxer in stream 1: 448 >= 448\n",
+      "detail": "",
       "key": "ch55",
       "channel": "La 2",
       "group": "04 Espanya",
@@ -587,7 +599,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 48
+      "epg_programmes": 51
     },
     {
       "ok": true,
@@ -604,9 +616,9 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 3.0,
+      "probe_seconds": 3.4,
       "reason": "",
-      "detail": "[null @ 0x6511c37e2d40] Application provided invalid, non monotonically increasing dts to muxer in stream 1: 704 >= 704\n",
+      "detail": "",
       "key": "ch59",
       "channel": "Clan",
       "group": "04 Espanya",
@@ -614,7 +626,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 96
+      "epg_programmes": 103
     },
     {
       "ok": true,
@@ -629,7 +641,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 3.5,
+      "probe_seconds": 3.4,
       "reason": "",
       "detail": "",
       "key": "ch57",
@@ -639,7 +651,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 45
+      "epg_programmes": 57
     },
     {
       "ok": false,
@@ -647,11 +659,11 @@
       "key": "ch53",
       "channel": "La 1",
       "group": "04 Espanya",
-      "failure_streak": 14,
+      "failure_streak": 15,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 28
+      "epg_programmes": 38
     },
     {
       "ok": true,
@@ -664,7 +676,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 0.4,
+      "probe_seconds": 0.7,
       "reason": "",
       "detail": "",
       "key": "ch65",
@@ -674,7 +686,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 143
+      "epg_programmes": 154
     },
     {
       "ok": true,
@@ -691,7 +703,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 10.5,
+      "probe_seconds": 8.2,
       "reason": "",
       "detail": "",
       "key": "ch63",
@@ -701,7 +713,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 131
+      "epg_programmes": 150
     },
     {
       "ok": true,
@@ -714,7 +726,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 0.4,
+      "probe_seconds": 0.5,
       "reason": "",
       "detail": "",
       "key": "ch67",
@@ -737,7 +749,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 0.6,
+      "probe_seconds": 1.2,
       "reason": "",
       "detail": "",
       "key": "ch69",
@@ -757,13 +769,14 @@
       "audio_codec": "aac",
       "fps": "25/1",
       "available_heights": [
+        240,
         360,
         480,
         720,
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 6.2,
+      "probe_seconds": 5.7,
       "reason": "",
       "detail": "",
       "key": "ch75",
@@ -773,7 +786,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 54
+      "epg_programmes": 61
     },
     {
       "ok": true,
@@ -789,7 +802,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 1.8,
+      "probe_seconds": 2.7,
       "reason": "",
       "detail": "",
       "key": "ch77",
@@ -815,12 +828,85 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 4.1,
+      "probe_seconds": 3.2,
       "reason": "",
       "detail": "",
       "key": "ch71",
       "channel": "CNN Headlines International (EN)",
       "group": "05 Notícies internacionals",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 15
+    },
+    {
+      "ok": true,
+      "height": 0,
+      "width": 0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "0/0",
+      "available_heights": [],
+      "bitrate": "11250",
+      "probe_seconds": 2.2,
+      "reason": "",
+      "detail": "",
+      "key": "ch81",
+      "channel": "CBS News 24/7 (EN)",
+      "group": "05 Notícies internacionals",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 13
+    },
+    {
+      "ok": false,
+      "reason": "no s'ha detectat vídeo i àudio",
+      "detail": "",
+      "key": "ch73",
+      "channel": "Sky News (EN)",
+      "group": "05 Notícies internacionals",
+      "failure_streak": 15,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 0
+    },
+    {
+      "ok": false,
+      "reason": "no s'ha detectat vídeo i àudio",
+      "detail": "https://nhkworld.webcdn.stream.ne.jp/www11/nhkworld-tv/global/2003458/live.m3u8: Server returned 404 Not Found\n",
+      "key": "ch79",
+      "channel": "NHK World Japan (EN)",
+      "group": "05 Notícies internacionals",
+      "failure_streak": 15,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 0
+    },
+    {
+      "ok": true,
+      "height": 720,
+      "width": 1280,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "30/1",
+      "available_heights": [
+        240,
+        360,
+        480,
+        720
+      ],
+      "bitrate": null,
+      "probe_seconds": 3.4,
+      "reason": "",
+      "detail": "",
+      "key": "ch85",
+      "channel": "Barça 24H",
+      "group": "06 Esports",
       "failure_streak": 0,
       "alternative_tests": [],
       "logo_ok": true,
@@ -841,86 +927,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 2.9,
-      "reason": "",
-      "detail": "",
-      "key": "ch81",
-      "channel": "CBS News 24/7 (EN)",
-      "group": "05 Notícies internacionals",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 18
-    },
-    {
-      "ok": false,
-      "reason": "no s'ha detectat vídeo i àudio",
-      "detail": "",
-      "key": "ch73",
-      "channel": "Sky News (EN)",
-      "group": "05 Notícies internacionals",
-      "failure_streak": 14,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 0
-    },
-    {
-      "ok": false,
-      "reason": "no s'ha detectat vídeo i àudio",
-      "detail": "https://nhkworld.webcdn.stream.ne.jp/www11/nhkworld-tv/global/2003458/live.m3u8: Server returned 404 Not Found\n",
-      "key": "ch79",
-      "channel": "NHK World Japan (EN)",
-      "group": "05 Notícies internacionals",
-      "failure_streak": 14,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 0
-    },
-    {
-      "ok": true,
-      "height": 720,
-      "width": 1280,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        240,
-        360,
-        480,
-        576,
-        720
-      ],
-      "bitrate": null,
       "probe_seconds": 2.4,
-      "reason": "",
-      "detail": "",
-      "key": "ch85",
-      "channel": "Barça 24H",
-      "group": "06 Esports",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 13
-    },
-    {
-      "ok": true,
-      "height": 720,
-      "width": 1280,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        240,
-        360,
-        480,
-        720
-      ],
-      "bitrate": null,
-      "probe_seconds": 4.1,
       "reason": "",
       "detail": "",
       "key": "ch87",
@@ -930,7 +937,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 9
+      "epg_programmes": 8
     },
     {
       "ok": true,
@@ -946,7 +953,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 5.5,
+      "probe_seconds": 3.7,
       "reason": "",
       "detail": "",
       "key": "ch91",
@@ -956,7 +963,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 31
+      "epg_programmes": 27
     },
     {
       "ok": false,
@@ -965,7 +972,7 @@
       "key": "ch99",
       "channel": "Red Bull TV (EN)",
       "group": "06 Esports",
-      "failure_streak": 8,
+      "failure_streak": 9,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
@@ -985,7 +992,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 3.0,
+      "probe_seconds": 2.8,
       "reason": "",
       "detail": "",
       "key": "ch93",
@@ -995,7 +1002,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 22
+      "epg_programmes": 21
     },
     {
       "ok": true,
@@ -1011,7 +1018,7 @@
         720
       ],
       "bitrate": null,
-      "probe_seconds": 3.3,
+      "probe_seconds": 2.9,
       "reason": "",
       "detail": "",
       "key": "ch95",
@@ -1021,7 +1028,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 14
+      "epg_programmes": 13
     },
     {
       "ok": true,
@@ -1038,7 +1045,7 @@
         684
       ],
       "bitrate": null,
-      "probe_seconds": 3.7,
+      "probe_seconds": 3.9,
       "reason": "",
       "detail": "",
       "key": "ch97",
@@ -1048,7 +1055,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 31
+      "epg_programmes": 28
     },
     {
       "ok": false,
@@ -1056,11 +1063,11 @@
       "key": "ch83",
       "channel": "Teledeporte",
       "group": "06 Esports",
-      "failure_streak": 14,
+      "failure_streak": 15,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 57
+      "epg_programmes": 69
     },
     {
       "ok": true,
@@ -1075,7 +1082,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 11.0,
+      "probe_seconds": 9.0,
       "reason": "",
       "detail": "",
       "key": "ch101",
@@ -1098,7 +1105,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 1.9,
+      "probe_seconds": 0.7,
       "reason": "",
       "detail": "",
       "key": "ch119",
@@ -1108,111 +1115,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 34
-    },
-    {
-      "ok": true,
-      "height": 684,
-      "width": 1216,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        240,
-        360,
-        480,
-        576,
-        684
-      ],
-      "bitrate": null,
-      "probe_seconds": 3.6,
-      "reason": "",
-      "detail": "",
-      "key": "ch103",
-      "channel": "Merlí",
-      "group": "07 Sèries",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 16
-    },
-    {
-      "ok": true,
-      "height": 684,
-      "width": 1216,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        576,
-        684
-      ],
-      "bitrate": null,
-      "probe_seconds": 2.6,
-      "reason": "",
-      "detail": "",
-      "key": "ch105",
-      "channel": "BBC Series",
-      "group": "07 Sèries",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 16
-    },
-    {
-      "ok": true,
-      "height": 684,
-      "width": 1216,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        240,
-        360,
-        480,
-        576,
-        684
-      ],
-      "bitrate": null,
-      "probe_seconds": 3.4,
-      "reason": "",
-      "detail": "",
-      "key": "ch109",
-      "channel": "Poirot & Miss Marple",
-      "group": "07 Sèries",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 14
-    },
-    {
-      "ok": true,
-      "height": 720,
-      "width": 1280,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        240,
-        360,
-        480,
-        720
-      ],
-      "bitrate": null,
-      "probe_seconds": 4.0,
-      "reason": "",
-      "detail": "",
-      "key": "ch111",
-      "channel": "Doctor Who",
-      "group": "07 Sèries",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 18
+      "epg_programmes": 39
     },
     {
       "ok": true,
@@ -1232,14 +1135,14 @@
       "probe_seconds": 3.5,
       "reason": "",
       "detail": "",
-      "key": "ch115",
-      "channel": "Embrujadas",
+      "key": "ch103",
+      "channel": "Merlí",
       "group": "07 Sèries",
       "failure_streak": 0,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 20
+      "epg_programmes": 14
     },
     {
       "ok": true,
@@ -1256,68 +1159,17 @@
         684
       ],
       "bitrate": null,
-      "probe_seconds": 4.0,
+      "probe_seconds": 3.9,
       "reason": "",
       "detail": "",
-      "key": "ch113",
-      "channel": "Rookie Blue",
+      "key": "ch105",
+      "channel": "BBC Series",
       "group": "07 Sèries",
       "failure_streak": 0,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 19
-    },
-    {
-      "ok": true,
-      "height": 684,
-      "width": 1216,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        240,
-        360,
-        480,
-        576,
-        684
-      ],
-      "bitrate": null,
-      "probe_seconds": 4.0,
-      "reason": "",
-      "detail": "",
-      "key": "ch117",
-      "channel": "Al salir de clase",
-      "group": "07 Sèries",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 33
-    },
-    {
-      "ok": true,
-      "height": 684,
-      "width": 1216,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        576,
-        684
-      ],
-      "bitrate": null,
-      "probe_seconds": 2.7,
-      "reason": "",
-      "detail": "",
-      "key": "ch131",
-      "channel": "Pluto TV Cine Estelar",
-      "group": "08 Cinema",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 10
+      "epg_programmes": 17
     },
     {
       "ok": true,
@@ -1337,14 +1189,14 @@
       "probe_seconds": 3.8,
       "reason": "",
       "detail": "",
-      "key": "ch133",
-      "channel": "Pluto TV Cine Acción",
-      "group": "08 Cinema",
+      "key": "ch109",
+      "channel": "Poirot & Miss Marple",
+      "group": "07 Sèries",
       "failure_streak": 0,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 9
+      "epg_programmes": 12
     },
     {
       "ok": true,
@@ -1357,46 +1209,21 @@
         240,
         360,
         480,
+        576,
         720
       ],
       "bitrate": null,
-      "probe_seconds": 2.8,
+      "probe_seconds": 2.9,
       "reason": "",
       "detail": "",
-      "key": "ch135",
-      "channel": "Pluto TV Cine de autor",
-      "group": "08 Cinema",
+      "key": "ch111",
+      "channel": "Doctor Who",
+      "group": "07 Sèries",
       "failure_streak": 0,
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 9
-    },
-    {
-      "ok": true,
-      "height": 720,
-      "width": 1280,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "fps": "30/1",
-      "available_heights": [
-        240,
-        360,
-        480,
-        720
-      ],
-      "bitrate": null,
-      "probe_seconds": 3.4,
-      "reason": "",
-      "detail": "",
-      "key": "ch137",
-      "channel": "Pluto TV Cine Clásico",
-      "group": "08 Cinema",
-      "failure_streak": 0,
-      "alternative_tests": [],
-      "logo_ok": true,
-      "change": null,
-      "epg_programmes": 9
+      "epg_programmes": 16
     },
     {
       "ok": true,
@@ -1416,6 +1243,193 @@
       "probe_seconds": 3.2,
       "reason": "",
       "detail": "",
+      "key": "ch115",
+      "channel": "Embrujadas",
+      "group": "07 Sèries",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 17
+    },
+    {
+      "ok": true,
+      "height": 684,
+      "width": 1216,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "30/1",
+      "available_heights": [
+        240,
+        360,
+        480,
+        576,
+        684
+      ],
+      "bitrate": null,
+      "probe_seconds": 3.8,
+      "reason": "",
+      "detail": "",
+      "key": "ch113",
+      "channel": "Rookie Blue",
+      "group": "07 Sèries",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 17
+    },
+    {
+      "ok": true,
+      "height": 684,
+      "width": 1216,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "30/1",
+      "available_heights": [
+        240,
+        360,
+        480,
+        576,
+        684
+      ],
+      "bitrate": null,
+      "probe_seconds": 3.6,
+      "reason": "",
+      "detail": "",
+      "key": "ch117",
+      "channel": "Al salir de clase",
+      "group": "07 Sèries",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 23
+    },
+    {
+      "ok": true,
+      "height": 720,
+      "width": 1280,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "30/1",
+      "available_heights": [
+        240,
+        360,
+        480,
+        720
+      ],
+      "bitrate": null,
+      "probe_seconds": 3.7,
+      "reason": "",
+      "detail": "",
+      "key": "ch131",
+      "channel": "Pluto TV Cine Estelar",
+      "group": "08 Cinema",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 8
+    },
+    {
+      "ok": true,
+      "height": 684,
+      "width": 1216,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "30/1",
+      "available_heights": [
+        240,
+        360,
+        480,
+        576,
+        684
+      ],
+      "bitrate": null,
+      "probe_seconds": 3.4,
+      "reason": "",
+      "detail": "",
+      "key": "ch133",
+      "channel": "Pluto TV Cine Acción",
+      "group": "08 Cinema",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 8
+    },
+    {
+      "ok": true,
+      "height": 720,
+      "width": 1280,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "30/1",
+      "available_heights": [
+        240,
+        360,
+        480,
+        576,
+        720
+      ],
+      "bitrate": null,
+      "probe_seconds": 2.6,
+      "reason": "",
+      "detail": "",
+      "key": "ch135",
+      "channel": "Pluto TV Cine de autor",
+      "group": "08 Cinema",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 8
+    },
+    {
+      "ok": true,
+      "height": 720,
+      "width": 1280,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "30/1",
+      "available_heights": [
+        240,
+        360,
+        480,
+        720
+      ],
+      "bitrate": null,
+      "probe_seconds": 4.1,
+      "reason": "",
+      "detail": "",
+      "key": "ch137",
+      "channel": "Pluto TV Cine Clásico",
+      "group": "08 Cinema",
+      "failure_streak": 0,
+      "alternative_tests": [],
+      "logo_ok": true,
+      "change": null,
+      "epg_programmes": 8
+    },
+    {
+      "ok": true,
+      "height": 684,
+      "width": 1216,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": "30/1",
+      "available_heights": [
+        240,
+        360,
+        480,
+        576,
+        684
+      ],
+      "bitrate": null,
+      "probe_seconds": 2.5,
+      "reason": "",
+      "detail": "",
       "key": "ch139",
       "channel": "Pluto TV Cine Comedia",
       "group": "08 Cinema",
@@ -1423,7 +1437,7 @@
       "alternative_tests": [],
       "logo_ok": true,
       "change": null,
-      "epg_programmes": 9
+      "epg_programmes": 8
     },
     {
       "ok": true,
@@ -1438,7 +1452,7 @@
         1080
       ],
       "bitrate": null,
-      "probe_seconds": 8.9,
+      "probe_seconds": 9.6,
       "reason": "",
       "detail": "",
       "key": "ch141",
