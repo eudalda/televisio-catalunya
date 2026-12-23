@@ -229,5 +229,15 @@
     "logos": 62,
     "epg_errors": [],
     "changes": []
+  },
+  {
+    "checked_at": "2026-12-23T13:42:14.290544+00:00",
+    "total": 63,
+    "operational": 45,
+    "full_hd": 21,
+    "epg_covered": 54,
+    "logos": 62,
+    "epg_errors": [],
+    "changes": []
   }
 ]
