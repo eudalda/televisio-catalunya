@@ -249,5 +249,20 @@
     "logos": 62,
     "epg_errors": [],
     "changes": []
+  },
+  {
+    "checked_at": "2026-12-25T13:40:37.836685+00:00",
+    "total": 63,
+    "operational": 46,
+    "full_hd": 21,
+    "epg_covered": 34,
+    "logos": 61,
+    "epg_errors": [
+      {
+        "source": "https://i.mjh.nz/PlutoTV/es.xml.gz",
+        "error": "HTTPError"
+      }
+    ],
+    "changes": []
   }
 ]
