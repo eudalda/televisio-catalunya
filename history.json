@@ -264,5 +264,15 @@
       }
     ],
     "changes": []
+  },
+  {
+    "checked_at": "2026-12-26T12:57:05.245520+00:00",
+    "total": 63,
+    "operational": 47,
+    "full_hd": 21,
+    "epg_covered": 54,
+    "logos": 62,
+    "epg_errors": [],
+    "changes": []
   }
 ]
