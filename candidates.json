@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T15:09:16.705301+00:00",
+  "checked_at": "2026-12-28T16:32:23.838957+00:00",
   "errors": [],
   "candidates": [
     {
@@ -25,7 +25,7 @@
       "url": "https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "existing_key": "ch3",
-      "logo": "https://pbs.twimg.com/profile_images/1968163923477098496/blka6O_j_200x200.jpg",
+      "logo": "https://graph.facebook.com/3catinfo/picture?width=200&height=200",
       "epg_id": "324.TV",
       "review": "pending; identity, rights, language and quality unverified"
     },
@@ -34,7 +34,7 @@
       "url": "https://directes-tv-cat.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "existing_key": "ch3",
-      "logo": "https://pbs.twimg.com/profile_images/1968163923477098496/blka6O_j_200x200.jpg",
+      "logo": "https://graph.facebook.com/3catinfo/picture?width=200&height=200",
       "epg_id": "324.TV",
       "review": "pending; identity, rights, language and quality unverified"
     },
@@ -43,7 +43,7 @@
       "url": "https://directes-tv-es.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "existing_key": "ch3",
-      "logo": "https://pbs.twimg.com/profile_images/1968163923477098496/blka6O_j_200x200.jpg",
+      "logo": "https://graph.facebook.com/3catinfo/picture?width=200&height=200",
       "epg_id": "324.TV",
       "review": "pending; identity, rights, language and quality unverified"
     },
@@ -52,7 +52,7 @@
       "url": "https://directes-tv-es.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "existing_key": "ch3",
-      "logo": "https://pbs.twimg.com/profile_images/1968163923477098496/blka6O_j_200x200.jpg",
+      "logo": "https://graph.facebook.com/3catinfo/picture?width=200&height=200",
       "epg_id": "324.TV",
       "review": "pending; identity, rights, language and quality unverified"
     },
@@ -61,7 +61,7 @@
       "url": "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "existing_key": "ch3",
-      "logo": "https://pbs.twimg.com/profile_images/1968163923477098496/blka6O_j_200x200.jpg",
+      "logo": "https://graph.facebook.com/3catinfo/picture?width=200&height=200",
       "epg_id": "324.TV",
       "review": "pending; identity, rights, language and quality unverified"
     },
@@ -966,24 +966,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "AMC Break (540p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512",
-      "epg_id": "AMCBreak.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "AMC Europe Spain (720p)",
-      "url": "http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-      "epg_id": "AMCEurope.uk@Spain",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "America TeVe USA",
       "url": "https://live.gideo.video/americateve2/master.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -1137,15 +1119,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "AXN (Spain) (720p)",
-      "url": "http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-      "epg_id": "AXN.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "AXN White (United States) (576i)",
       "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rnd.m3u8",
       "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
@@ -1254,15 +1227,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "Boing (Spain) (720p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/boing/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/nUYuCAP.png",
-      "epg_id": "Boing.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "BOM Cine",
       "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -1317,15 +1281,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "Calle 13 Universal (1080p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/calle_13_fhd/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Calle13_logo.svg",
-      "epg_id": "Calle13Universal.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "Canal 1 Mar Menor Torre Pacheco",
       "url": "https://directo.tuwebtv.es/canal1.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -1359,15 +1314,6 @@
       "existing_key": null,
       "logo": "https://i.imgur.com/9RoBASf.png",
       "epg_id": "Canal2000.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Canal 25 TV Barbastro (1080p)",
-      "url": "https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/p6YA5k0.png",
-      "epg_id": "Canal25TVBarbastro.es@SD",
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
@@ -1503,15 +1449,6 @@
       "existing_key": null,
       "logo": "https://graph.facebook.com/CanalExtremadura/picture?width=200&height=200",
       "epg_id": "Extremadura.TV",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Canal Hollywood (1080p)",
-      "url": "http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png",
-      "epg_id": "CanalHollywood.es@SD",
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
@@ -1983,15 +1920,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "Cuatro (576p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/NYLnABb.png",
-      "epg_id": "Cuatro.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "Current Time TV",
       "url": "https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/playlist.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -2109,33 +2037,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "DAZN 1 Spain",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/2Z2EmZF.png",
-      "epg_id": "DAZN1.uk@Spain",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "DAZN 3 Spain (1080p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/2rXsq2m.png",
-      "epg_id": "DAZN3.uk@Spain",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "DAZN F1 (1080p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/yFCr5XX.png",
-      "epg_id": "DAZNF1.uk@Spain",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "De Laredu Lin TV",
       "url": "https://eu1.servers10.com:8081/8034/index.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -2205,24 +2106,6 @@
       "existing_key": null,
       "logo": "https://i.imgur.com/AqGIoIt.png",
       "epg_id": "DistritoTV.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Divinity (720p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/o7fvEr6.png",
-      "epg_id": "Divinity.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "DKISS (1080p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/DKISS_2019_logo.svg/960px-DKISS_2019_logo.svg.png",
-      "epg_id": "DKISS.es@SD",
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
@@ -2361,15 +2244,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "El Toro TV (1080p)",
-      "url": "https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png",
-      "epg_id": "ElToroTV.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "Elche 7 TV",
       "url": "https://elche7tv.gestec-video.com/hls/canal2.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -2419,7 +2293,7 @@
       "url": "https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=TDTCh4nnelsES",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "existing_key": null,
-      "logo": "https://cdn.energeek.cl/logos/EG-Radio-2025_pfp.png",
+      "logo": "https://cdn.energeek.cl/logos/EG-Radio-2025_brand.png",
       "epg_id": "",
       "review": "pending; identity, rights, language and quality unverified"
     },
@@ -2428,7 +2302,7 @@
       "url": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=TDTCh4nnelsES",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "existing_key": null,
-      "logo": "https://cdn.energeek.cl/logos/EG-Radio-2025_pfp.png",
+      "logo": "https://cdn.energeek.cl/logos/EG-Radio-2025_brand.png",
       "epg_id": "",
       "review": "pending; identity, rights, language and quality unverified"
     },
@@ -2865,15 +2739,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "Historia HD (1080p)",
-      "url": "https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/VUy8xIG.png",
-      "epg_id": "Historia.es@HD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "Historia Y Vida (720p)",
       "url": "https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8",
       "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
@@ -3046,7 +2911,7 @@
     },
     {
       "name": "La 1 (1080p)",
-      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?app_bundle=[APP_BUNDLE]&avod=1&coppa=0&did=[DEVICE_ID]&dnt=[DNS]&ifa_type=[IFA_TYPE]&ip=[IP]&is_lat=[LMT]&network_id=15619&td=6&ua=[UA]&us_privacy=[US_PRIVACY]",
       "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "existing_key": null,
       "logo": "https://i.ibb.co/MxJNPHsn/La-1.png",
@@ -3195,15 +3060,6 @@
       "existing_key": null,
       "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649",
       "epg_id": "LaSeptima.es@HD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "La Sexta (1080p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/aKV5voq.png",
-      "epg_id": "LaSexta.es@SD",
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
@@ -3459,6 +3315,15 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
+      "name": "Mirame TV (1080p)",
+      "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?live=1&network_id=13696",
+      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
+      "existing_key": null,
+      "logo": "https://i.imgur.com/LK4pLgT.png",
+      "epg_id": "MirameTV.es@SD",
+      "review": "pending; identity, rights, language and quality unverified"
+    },
+    {
       "name": "MIXIA TV (720p)",
       "url": "https://51-170-59-73.sslip.io/tv/mixiatv.m3u8",
       "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
@@ -3612,24 +3477,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "Negocios TV (1080p)",
-      "url": "https://streaming013.gestec-video.com/hls/negociostv.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://m.media-amazon.com/images/I/21HEgSJn2gL.png",
-      "epg_id": "NegociosTV.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Neox (720p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png",
-      "epg_id": "Neox.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "New Delhi TV 24x7 India",
       "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/ndtv24x7master.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -3663,15 +3510,6 @@
       "existing_key": null,
       "logo": "https://graph.facebook.com/nhkworld/picture?width=200&height=200",
       "epg_id": "",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Nickelodeon (Spain) HD (720p)",
-      "url": "http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/E84jnP8.png",
-      "epg_id": "Nickelodeon.es@HD",
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
@@ -4521,15 +4359,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "RT en Espanol (1080p)",
-      "url": "http://168.196.127.137:6001/play/a0a9/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png",
-      "epg_id": "RTenEspanol.ru@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "RTCG SAT Montenegro",
       "url": "https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -5016,15 +4845,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "Star Channel (Spain) (1080p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/fox/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
-      "epg_id": "StarChannel.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "Star Chequia",
       "url": "https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -5088,15 +4908,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "Syfy (Spain) (406p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/syfy_fhd/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/4fMWhUE.png",
-      "epg_id": "Syfy.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "Tagesschau24 Alemania",
       "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -5142,15 +4953,6 @@
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
-      "name": "TCM (Spain) (1080p)",
-      "url": "http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://i.imgur.com/juCNJxd.png",
-      "epg_id": "TCM.es@SD",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
       "name": "TEF",
       "url": "https://tef.servertv.online:3268/live/teflive.m3u8",
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
@@ -5184,15 +4986,6 @@
       "existing_key": null,
       "logo": "https://graph.facebook.com/Telesaforcom/picture?width=200&height=200",
       "epg_id": "",
-      "review": "pending; identity, rights, language and quality unverified"
-    },
-    {
-      "name": "Telecinco (Spain) (1080p)",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8",
-      "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "existing_key": null,
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Telecinco.svg/500px-Telecinco.svg.png",
-      "epg_id": "Telecinco.es@SD",
       "review": "pending; identity, rights, language and quality unverified"
     },
     {
